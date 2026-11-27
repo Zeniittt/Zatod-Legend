@@ -237,7 +237,16 @@ public static class D34ResourceAudit
             foreach (var clip in set.Clips)
             {
                 string context = path + "#" + clip.State;
-                Asset<AnimationClip>("AnimationClip", clip.ClipResource, context);
+                if(string.IsNullOrEmpty(set.AtlasResource))Asset<AnimationClip>("AnimationClip", clip.ClipResource, context);
+                else
+                {
+                    var timeline=Asset<TextAsset>("AtlasTimeline",set.AtlasResource,context);
+                    if(timeline!=null)
+                    {
+                        var atlas=ZatodAtlasGeometry.Read(timeline);Asset<Texture2D>("AtlasTexture",atlas.TextureResource,context);
+                        if(!atlas.Actions.Any(a=>a.Name==clip.State && a.Frames.Length==clip.SourceFrames.Count))Issue("InvalidAtlasAction",context,origin);
+                    }
+                }
                 if (clip.AudioCues == null)
                 {
                     Issue("InvalidAnimationCues", context, origin);

@@ -13,6 +13,7 @@ namespace Zatod.Presentation
         public float SampleSeconds { get; private set; }
         public int PresentationHeight { get; private set; }
         UnityEngine.UI.Image image;
+        ZatodAtlasGraphic atlas;
         GameObject sampler;
         SpriteRenderer rendererSource;
         PlayableGraph graph;
@@ -26,6 +27,11 @@ namespace Zatod.Presentation
             var asset = Resources.Load<TextAsset>(setResource);
             if (asset == null) return;
             var set = JsonUtility.FromJson<HeroAnimationSetData>(asset.text);
+            if(!string.IsNullOrEmpty(set.AtlasResource))
+            {
+                foreach(var entry in set.Clips)definitions.Add(entry.State,entry);
+                atlas=gameObject.AddComponent<ZatodAtlasGraphic>();atlas.Initialize(set.AtlasResource);return;
+            }
             foreach (var entry in set.Clips)
             {
                 var clip = Resources.Load<AnimationClip>(entry.ClipResource);
@@ -45,6 +51,17 @@ namespace Zatod.Presentation
 
         public void Sample(string state, float seconds, bool facingRight, float scale, bool projectile = false, bool stabilizeRoot = false)
         {
+            if(atlas!=null)
+            {
+                if(!definitions.TryGetValue(state,out var entry))return;
+                seconds=Mathf.Max(0,seconds);SampleSeconds=entry.Loop?Mathf.Repeat(seconds,entry.DurationSeconds):Mathf.Min(seconds,Mathf.Max(0,entry.DurationSeconds-.0001f));
+                CurrentState=state;PresentationHeight=entry.PresentationHeight;
+                atlas.Sample(state,entry.FrameIndex(SampleSeconds),scale);
+                var bounds=atlas.PixelBounds;var target=(RectTransform)transform;
+                target.sizeDelta=new Vector2(bounds.size.x,bounds.size.y)*scale;
+                target.pivot=new Vector2(-bounds.min.x/bounds.size.x,-bounds.min.y/bounds.size.y);
+                target.localScale=new Vector3(facingRight?1:-1,1,1);return;
+            }
             if (image == null || !clips.TryGetValue(state, out var clip)) return;
             var definition = definitions[state];
             float duration = definition.DurationSeconds;
@@ -101,7 +118,12 @@ namespace Zatod.Presentation
         {
             var rect = (RectTransform)transform;
             int reference = definitions[CurrentState].VisualReferenceWidthPixels;
-            float fraction = reference > 0 && image.sprite != null ? image.sprite.rect.width / reference : 1;
+            float fraction = reference > 0 && image!=null && image.sprite != null ? image.sprite.rect.width / reference : 1;
+            if(atlas!=null)
+            {
+                fraction=reference>0?atlas.PixelBounds.size.x/reference:1;
+                atlas.StretchWidth(Mathf.Max(1,width*fraction));rect.sizeDelta=new Vector2(Mathf.Max(1,width*fraction),rect.sizeDelta.y);return;
+            }
             rect.sizeDelta = new Vector2(Mathf.Max(1,width * fraction),rect.sizeDelta.y);
         }
         void OnDestroy() { if (graph.IsValid()) graph.Destroy(); }

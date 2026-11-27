@@ -307,16 +307,14 @@ namespace Zatod.Presentation
                 actor.Root.position=Point(x,y,height);actor.Sprite.Sample(action,(float)sampleTime,state.FacingRight,(float)state.ArtScale*.7388535f);
                 if(normalMaterial==null)normalMaterial=Resources.Load<Material>("Zatod/World/ZatodWorldSprite");
                 if(state.Shader!=ZatodBuffShader.None && buffMaterial==null)buffMaterial=Resources.Load<Material>("Zatod/World/ZatodBuffSprite");
-                actor.Sprite.Renderer.sharedMaterial=state.Shader==ZatodBuffShader.None?normalMaterial:buffMaterial;
-                buffProperties.Clear();buffProperties.SetFloat("_NativeBuff",(int)state.Shader);actor.Sprite.Renderer.SetPropertyBlock(buffProperties);
-                actor.Sprite.Renderer.transform.localScale=Vector3.Scale(actor.Sprite.Renderer.transform.localScale,new Vector3((float)state.RenderScaleX,(float)state.RenderScaleY,1));
+                buffProperties.Clear();buffProperties.SetFloat("_NativeBuff",(int)state.Shader);
                 var color=frame.DimForUltimate && !state.UltimateStartup?DimActor:Color.white;
                 if(state.Icebound && state.Shader==ZatodBuffShader.None)color*=new Color(.66f,.84f,1);
                 color.a=CorpseAlpha(state,clip,sampleTime);
-                actor.Sprite.Renderer.color=color;
-                actor.Sprite.Renderer.sortingOrder=1000-Mathf.RoundToInt((float)y*10);
+                actor.Sprite.ApplyAppearance(state.Shader==ZatodBuffShader.None?normalMaterial:buffMaterial,buffProperties,color,
+                    1000-Mathf.RoundToInt((float)y*10),new Vector2((float)state.RenderScaleX,(float)state.RenderScaleY));
                 actor.Hit.enabled=canInput && state.Team==team && state.CanActivateUltimate && UltimatePending?.Invoke(state.EntityId)!=true;
-                var bounds=actor.Sprite.Renderer.bounds;actor.Hit.size=bounds.size;actor.Hit.offset=bounds.center-actor.Root.position;
+                var bounds=actor.Sprite.Bounds;actor.Hit.size=bounds.size;actor.Hit.offset=bounds.center-actor.Root.position;
                 DrawHealth(actor,state,interpolation);
                 if(state.CastInterruptedTick>actor.CastInterruptedTick || actor.WasAlive && !state.Alive)actor.Audio.Source?.Stop();
                 actor.CastInterruptedTick=state.CastInterruptedTick;actor.WasAlive=state.Alive;
@@ -345,7 +343,7 @@ namespace Zatod.Presentation
                 state.Motion.Project(state.X,state.Y,state.Height,interpolation,out double x,out double y,out double height);
                 effect.transform.position=Point(x,y,height+state.HeightOffset);effect.Sample(action,(float)elapsed,state.FacingRight,(float)state.Scale*.7388535f,state.Kind=="projectile");
                 int depth=Mathf.RoundToInt((float)y*10);
-                effect.Renderer.sortingOrder=state.Layer switch
+                int effectOrder=state.Layer switch
                 {
                     ZatodBuffEffectLayer.BehindActor=>999-depth,
                     ZatodBuffEffectLayer.InFrontOfActor=>1001-depth,
@@ -354,7 +352,7 @@ namespace Zatod.Presentation
                     ZatodBuffEffectLayer.WorldActors=>1000-depth,
                     _=>2000-depth
                 };
-                effect.Renderer.color=frame.DimForUltimate && !litActors.Contains(state.ActorId)?DimActor:Color.white;
+                effect.ApplyAppearance(normalMaterial,null,frame.DimForUltimate && !litActors.Contains(state.ActorId)?DimActor:Color.white,effectOrder,Vector2.one);
                 PlayCues(entry.Audio,action==first.State?first:loop,cueTime,playAudio);
                 if(state.Kind=="chain")
                 {

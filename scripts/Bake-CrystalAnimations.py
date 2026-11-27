@@ -15,6 +15,9 @@ for section in ['Heroes','Monsters']:
  units.extend(x for x in json.loads((DATA/(section+'.txt')).read_text(encoding='utf8'))[section] if x.get('SourceUnitId'))
 def bake(unit):
  resource=unit['SourceResource']
+ active_set=UNITY/'Assets/Zatod/Resources/Zatod'/resource/'AnimationSet.txt'
+ if active_set.is_file() and json.loads(active_set.read_text(encoding='utf-8')).get('AtlasResource'):
+  raise ValueError('Resource already uses a native part atlas; use Import-ZatodAtlases.py --only '+resource+' instead of recreating baked sheets.')
  if unit.get('RecoveredFolder'):
   folder=Path(unit['RecoveredFolder']);animation=json.loads((folder/'animation.json').read_text(encoding='utf-8'));sprites={}
   for element in animation['elements']:
