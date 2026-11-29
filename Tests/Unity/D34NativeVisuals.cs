@@ -28,10 +28,10 @@ public static class D34NativeVisuals
             {
                 float x=(index%4-1.5f)*4,y=(1-index/4)*3.3f;
                 var go=new GameObject(shader.ToString());UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(go,scene);var sprite=go.AddComponent<ZatodBattleSprite>();sprite.Initialize(HeroDataJson.LoadBundledCatalog().Hero("coco").AnimationSetResource);sprite.Sample("Idle",.25f,true,1);
-                var size=sprite.Renderer.bounds.size;float scale=2.4f/Mathf.Max(size.x,size.y);sprite.Sample("Idle",.25f,true,scale);
-                go.transform.position=new Vector3(x,y,0);var bounds=sprite.Renderer.bounds;go.transform.position+=new Vector3(x-bounds.center.x,y-bounds.center.y+.3f,0);
-                if(shader!=ZatodBuffShader.None)sprite.Renderer.sharedMaterial=Resources.Load<Material>("Zatod/World/ZatodBuffSprite");
-                var props=new MaterialPropertyBlock();props.SetFloat("_NativeBuff",(int)shader);sprite.Renderer.SetPropertyBlock(props);
+                var size=sprite.Bounds.size;float scale=2.4f/Mathf.Max(size.x,size.y);sprite.Sample("Idle",.25f,true,scale);
+                go.transform.position=new Vector3(x,y,0);var bounds=sprite.Bounds;go.transform.position+=new Vector3(x-bounds.center.x,y-bounds.center.y+.3f,0);
+
+                var props=new MaterialPropertyBlock();props.SetFloat("_NativeBuff",(int)shader);sprite.ApplyAppearance(Resources.Load<Material>(shader==ZatodBuffShader.None?"Zatod/World/ZatodWorldSprite":"Zatod/World/ZatodBuffSprite"),props,Color.white,0,Vector2.one);
                 var label=new GameObject("Name",typeof(TextMesh));UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(label,scene);label.transform.position=new Vector3(x,y-1.15f,-.5f);var text=label.GetComponent<TextMesh>();text.text=((int)shader)+" "+shader;text.fontSize=40;text.characterSize=.095f;text.anchor=TextAnchor.MiddleCenter;text.color=Color.white;index++;
             }
             camera.Render();RenderTexture.active=target;pixels.ReadPixels(new Rect(0,0,1600,1000),0,0);pixels.Apply();File.WriteAllBytes(output,pixels.EncodeToPNG());return new{Path=output,Shaders=11};
@@ -62,37 +62,37 @@ public static class D34NativeVisuals
             var props=new MaterialPropertyBlock();
             foreach(ZatodBuffShader shader in Enum.GetValues(typeof(ZatodBuffShader)))
             {
-                unit.Shader=shader;Draw();var renderer=Actor().Renderer;renderer.GetPropertyBlock(props);
-                Check(renderer.enabled && renderer.sprite!=null,"Shader lost actor sprite: "+shader);
+                unit.Shader=shader;Draw();var renderer=Actor().ActiveRenderer;renderer.GetPropertyBlock(props);
+                Check(renderer.enabled && Actor().HasSample,"Shader lost actor sprite: "+shader);
                 Check(renderer.sharedMaterial!=null && renderer.sharedMaterial.shader.isSupported,"Unsupported native material: "+shader);
                 Check(props.GetFloat("_NativeBuff")== (int)shader,"Incorrect per-actor shader: "+shader);
             }
             unit.Shader=ZatodBuffShader.Frozen;unit.Icebound=true;unit.Action="Move";unit.FrozenAction="Idle";unit.FrozenActionElapsed=.25;
-            Draw();var frozen=Actor().Renderer.sprite;Draw(.1);
-            Check(Actor().CurrentState=="Idle" && Actor().Renderer.sprite==frozen,"Frozen pose advanced between ticks");
+            Draw();var frozen=Actor().SampleFrame;Draw(.1);
+            Check(Actor().CurrentState=="Idle" && Actor().SampleFrame==frozen,"Frozen pose advanced between ticks");
             unit.Icebound=false;unit.Shader=ZatodBuffShader.None;unit.Action="Idle";
             var forms=catalog.Data.Skills.SelectMany(s=>(s.Crystal.NativeForm?.Enabled==true?new[]{s.Crystal.NativeForm}:Array.Empty<ZatodBattleFormDefinition>()).Concat(s.Crystal.Summon?.Forms??new System.Collections.Generic.List<ZatodBattleFormDefinition>())).GroupBy(f=>f.Resource).Select(g=>g.First()).ToArray();
             string normal=unit.AnimationSetResource;
             foreach(var form in forms)
             {
-                var old=Actor().Renderer;unit.AnimationSetResource=form.AnimationSetResource;Draw();
-                Check(Actor().Resource==form.AnimationSetResource && Actor().Renderer.sprite!=null,"Form sprite missing: "+form.Resource);
-                Check(old!=Actor().Renderer && !old.enabled,"Form left the old renderer active");
+                var old=Actor().ActiveRenderer;unit.AnimationSetResource=form.AnimationSetResource;Draw();
+                Check(Actor().Resource==form.AnimationSetResource && Actor().HasSample,"Form sprite missing: "+form.Resource);
+                Check(old!=Actor().ActiveRenderer && !old.enabled,"Form left the old renderer active");
             }
             unit.AnimationSetResource=normal;Draw();
-            Check(Actor().Resource==normal && Actor().Renderer.sharedMaterial.name.Contains("ZatodWorldSprite"),"Form exit did not restore the ordinary renderer");
+            Check(Actor().Resource==normal && Actor().ActiveRenderer.sharedMaterial.name.Contains(Actor().UsesAtlas?"AtlasSprite":"ZatodWorldSprite"),"Form exit did not restore the ordinary renderer");
             int id=6000;
             foreach(var pair in new[]{("eff_point_DOOM_ult.cha",ZatodBuffEffectLayer.BehindBattlefieldActors,-9000),("eff_point_Luna_night.cha",ZatodBuffEffectLayer.WorldActors,1000),("eff_point_Luna_moon.cha",ZatodBuffEffectLayer.AboveBattlefield,19000)})
             {
                 frame.Visuals.Clear();frame.Visuals.Add(new ZatodVisualState{Id=++id,Resource=pair.Item1,Kind="effect",Layer=pair.Item2,Scale=1,Elapsed=.125});Draw();
                 var fx=stage.transform.Find("Effect_"+id).GetComponent<ZatodBattleSprite>();
-                Check(fx.Renderer.sprite!=null && fx.Renderer.sortingOrder==pair.Item3,"Incorrect scene-effect layer: "+pair.Item1);
+                Check(fx.HasSample && fx.ActiveRenderer.sortingOrder==pair.Item3,"Incorrect scene-effect layer: "+pair.Item1);
             }
             frame.Visuals.Clear();
             unit.Hp=0;unit.Action="Death";unit.DeathElapsed=0;unit.ActionElapsed=0;Draw();
-            Check(Actor().Renderer.color.a==1,"Corpse vanished before its hold");
+            Check(Actor().Tint.a==1,"Corpse vanished before its hold");
             unit.DeathElapsed=unit.ActionElapsed=20;Draw();
-            Check(Actor().Renderer.color.a==0,"Corpse did not finish fading");
+            Check(Actor().Tint.a==0,"Corpse did not finish fading");
             unit.Hp=unit.MaxHp*.1;unit.Action="Idle";unit.ActionElapsed=0;unit.DeathElapsed=0;frame.Tick=40;
             var hud=(ZatodBattleHudLayout)typeof(ZatodPrototypeView).GetField("hud",Private).GetValue(host);
             var drawHud=typeof(ZatodPrototypeView).GetMethod("DrawHud",Private);

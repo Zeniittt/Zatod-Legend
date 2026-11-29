@@ -39,7 +39,13 @@ public static class D35EditorChecks
         {
             var asset=Resources.Load<TextAsset>("Zatod/"+id+"/AnimationSet");Check(asset!=null,"Missing effect set: "+id);
             var set=JsonUtility.FromJson<Zatod.Animation.HeroAnimationSetData>(asset.text);
-            foreach(var clip in set.Clips)Check(Resources.Load<AnimationClip>(clip.ClipResource)!=null,"Missing effect clip: "+clip.ClipResource);
+            if(!string.IsNullOrEmpty(set.AtlasResource))
+            {
+                var atlas=Zatod.Presentation.ZatodAtlasGeometry.Read(Resources.Load<TextAsset>(set.AtlasResource));
+                Check(Resources.Load<Texture2D>(atlas.TextureResource)!=null,"Missing effect atlas: "+atlas.TextureResource);
+                foreach(var clip in set.Clips)Check(atlas.Actions.Any(a=>a.Name==clip.State && a.Frames.Length==clip.SourceFrames.Count),"Missing native action: "+clip.State);
+            }
+            else foreach(var clip in set.Clips)Check(Resources.Load<AnimationClip>(clip.ClipResource)!=null,"Missing effect clip: "+clip.ClipResource);
         }
         ConfigChecks();SeedServer(catalog);
         EditorSceneManager.OpenScene(ZatodPrototypeSetup.ScenePath);

@@ -48,19 +48,19 @@ public static class D34ContentArt
             try
             {
                 var visual=go.AddComponent<ZatodBattleSprite>();visual.Initialize("Zatod/"+resource+"/AnimationSet");
-                var bake=Newtonsoft.Json.Linq.JObject.Parse(File.ReadAllText("Assets/Zatod/Art/Imported/"+resource+"/bake-manifest.txt"));
+                var bake=Newtonsoft.Json.Linq.JObject.Parse(File.ReadAllText(ZatodAtlasImport.LegacyManifestPath(resource)));
                 foreach(var action in visual.Set.Clips)
                 {
                     foreach(float progress in new[]{0f,.5f,.99f})
                     {
                         visual.Sample(action.State,action.DurationSeconds*progress,true,1);
-                        if(visual.Renderer.sprite==null || !visual.Renderer.enabled)throw new InvalidDataException("Empty effect sprite: "+resource+"/"+action.State);
+                        if(!visual.HasSample || !visual.ActiveRenderer.enabled)throw new InvalidDataException("Empty effect sprite: "+resource+"/"+action.State);
                         if(bake["BakeScale"]!=null)
                         {
                             var source=bake["Actions"].Single(a=>(string)a["Name"]==action.State);
-                            if(Math.Abs(visual.Renderer.sprite.pixelsPerUnit-(double)bake["PixelsPerUnit"])>.0001 ||
-                                Math.Abs(visual.Renderer.sprite.bounds.size.x-(double)source["SourceWidth"]/100)>.011 ||
-                                Math.Abs(visual.Renderer.sprite.bounds.size.y-(double)source["SourceHeight"]/100)>.011)
+                            if((!visual.UsesAtlas && Math.Abs(visual.Renderer.sprite.pixelsPerUnit-(double)bake["PixelsPerUnit"])>.0001) ||
+                                Math.Abs(visual.Bounds.size.x-(double)source["SourceWidth"]/100)>.011 ||
+                                Math.Abs(visual.Bounds.size.y-(double)source["SourceHeight"]/100)>.011)
                                 throw new InvalidDataException("Oversized effect lost its native world size: "+resource);
                             scaledChecks++;
                         }

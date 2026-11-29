@@ -49,7 +49,7 @@ public static class D34HeroImport
                 foreach(var slot in definition.SkillSlots)
                     Check(Resources.Load<Sprite>("Zatod/UI/Hero/Skills/Icons/"+slot.SkillId)!=null,"Missing skill icon: "+slot.SkillId);
             }
-            var manifestAsset=JsonUtility.FromJson<ZatodBakeManifest>(File.ReadAllText("Assets/Zatod/Art/Imported/"+hero.SourceResource+"/bake-manifest.txt"));
+            var manifestAsset=JsonUtility.FromJson<ZatodBakeManifest>(File.ReadAllText(ZatodAtlasImport.LegacyManifestPath(hero.SourceResource)));
             var asset=Resources.Load<TextAsset>(hero.AnimationSetResource);
             Check(asset!=null,"Missing animation set: "+hero.Id);
             var set=JsonUtility.FromJson<HeroAnimationSetData>(asset.text);
@@ -58,6 +58,12 @@ public static class D34HeroImport
                 var entry=set.Clips.Single(c=>c.State==action.Name);
                 Check(Math.Abs(entry.SourceDurationSeconds-action.Duration)<.00001,"Duration mismatch: "+hero.Id+"/"+action.Name);
                 Check(entry.FrameTimes.Count==action.Frames.Length,"Lost frames: "+hero.Id+"/"+action.Name);
+                if(!string.IsNullOrEmpty(set.AtlasResource))
+                {
+                    var native=ZatodAtlasGeometry.Read(Resources.Load<TextAsset>(set.AtlasResource)).Actions.Single(a=>a.Name==entry.State);
+                    Check(Math.Abs(native.Fps-action.Fps)<.0001 && native.Frames.Length==action.Frames.Length,"Native FPS/frame count mismatch");
+                    actions++;frames+=action.Frames.Length;continue;
+                }
                 var clip=Resources.Load<AnimationClip>(entry.ClipResource);
                 Check(clip!=null,"Missing clip: "+entry.ClipResource);
                 Check(Math.Abs(clip.frameRate-action.Fps)<.0001,"FPS mismatch: "+hero.Id+"/"+action.Name);
@@ -66,7 +72,7 @@ public static class D34HeroImport
                 foreach(var key in keys)Check(key.value is Sprite,"Null baked sprite: "+hero.Id+"/"+action.Name);
                 actions++;frames+=action.Frames.Length;
             }
-            foreach(var sheet in manifestAsset.Sheets)
+            if(string.IsNullOrEmpty(set.AtlasResource))foreach(var sheet in manifestAsset.Sheets)
             {
                 var sprites=AssetDatabase.LoadAllAssetsAtPath(sheet.Path).OfType<Sprite>().ToDictionary(sprite=>sprite.name);
                 var importer=(TextureImporter)AssetImporter.GetAtPath(sheet.Path);
@@ -103,7 +109,7 @@ public static class D34HeroImport
                 foreach(float progress in new[]{0f,.5f,.99f})
                 {
                     visual.Sample(action.State,action.DurationSeconds*progress,true,1);
-                    if(visual.Renderer.sprite==null || !visual.Renderer.enabled)throw new InvalidOperationException("Empty sprite: "+hero.Id+"/"+action.State);
+                    if(!visual.HasSample || !visual.ActiveRenderer.enabled)throw new InvalidOperationException("Empty sprite: "+hero.Id+"/"+action.State);
                     samples++;
                 }
             }
@@ -133,11 +139,11 @@ public static class D34HeroImport
                 UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(go,scene);
                 var visual=go.AddComponent<ZatodBattleSprite>();visual.Initialize(hero.AnimationSetResource);
                 visual.Sample("Idle",.25f,true,1);
-                var size=visual.Renderer.bounds.size;
+                var size=visual.Bounds.size;
                 float scale=2.4f/Mathf.Max(size.x,size.y);
                 visual.Sample("Idle",.25f,true,scale);
                 go.transform.position=new Vector3((i%5-2)*3.2f,(1-i/5)*3.3f-.2f,0);
-                var bounds=visual.Renderer.bounds;
+                var bounds=visual.Bounds;
                 go.transform.position+=new Vector3(go.transform.position.x-bounds.center.x,go.transform.position.y-bounds.center.y+.25f,0);
                 var label=new GameObject("Name",typeof(TextMesh));
                 UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(label,scene);

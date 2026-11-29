@@ -7,6 +7,8 @@ namespace Zatod.Animation
     public sealed class HeroAnimationSetData
     {
         public string HeroId;
+        // Optional part-atlas timeline. Empty keeps the existing baked Sprite clips.
+        public string AtlasResource;
         public int CanvasWidth = 1152, CanvasHeight = 512, PixelsPerUnit = 100;
         public float AnchorPixelX = 576, AnchorPixelY = 28;
         public List<HeroAnimationClipData> Clips = new List<HeroAnimationClipData>();

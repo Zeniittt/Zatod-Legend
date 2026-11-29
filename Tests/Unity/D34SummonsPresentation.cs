@@ -103,7 +103,7 @@ public static class D34SummonsPresentation
                 var actor=stage.transform.Find("Hero_"+summon.EntityId);
                 Require(actor!=null,"The stage did not add a summon renderer.");
                 var sprite=actor.GetComponent<ZatodBattleSprite>();
-                Require(sprite!=null && sprite.Renderer.sprite!=null && sprite.Renderer.enabled,
+                Require(sprite!=null && sprite.HasSample && sprite.ActiveRenderer.enabled,
                     "The summon does not render its idle sprite.");
                 Require(!actor.GetComponent<BoxCollider2D>().enabled,"A summon could be clicked for manual control.");
             }
