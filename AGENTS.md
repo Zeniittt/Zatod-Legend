@@ -10,6 +10,8 @@
 
 ## Giữ các quyết định đã chốt
 
+- Animation runtime đã chuyển sang atlas ghép mảnh theo D10 ngày 27/11/2026, gồm Hero/quái/form/effect/world/UI. Bản bake trước nằm tại `Legacy Animation Bake/` ở root, ngoài Unity/Assets; giữ ảnh/manifest/metadata/GUID để đối chiếu, không tự đưa lại vào Assets. Dùng `scripts/Import-ZatodAtlases.py` rồi `Zatod.Editor.ZatodAtlasImport.Apply` khi cập nhật native art; baker cũ chặn ghi đè resource đã dùng atlas. Không đổi clock/FPS/pivot/layer/audio hoặc combat vì đổi representation; đọc REVIEW-029 trước sửa lỗi atlas/Canvas.
+
 - Khi người dùng chốt hoặc thay đổi thiết kế, cập nhật `Design.md` trong cùng lượt làm việc. Ghi rõ quyết định, ngày, phạm vi và trạng thái đã triển khai hay chưa.
 - Tách quyết định đã chốt, đề xuất đang brainstorm và hành vi chỉ quan sát được từ Crystal Legends. Không biến đề xuất của agent thành yêu cầu đã được người dùng duyệt.
 - Nếu công việc sẽ phá một quyết định đã chốt, nêu mã quyết định, phần xung đột và ảnh hưởng; dừng phần thay đổi đó để cùng người dùng brainstorm trước khi làm. Vẫn có thể tiếp tục phần độc lập không xung đột.
