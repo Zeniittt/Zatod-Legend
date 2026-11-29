@@ -22,6 +22,9 @@ namespace Zatod.Editor
         public static void ImportBakedResource(string resource,bool mobileCompression=false)
         {
             if(string.IsNullOrWhiteSpace(resource) || resource.IndexOfAny(new[]{'/','\\'})>=0 || resource=="..")throw new ArgumentException("Invalid baked resource name.",nameof(resource));
+            string existingSet="Assets/Zatod/Resources/Zatod/"+resource+"/AnimationSet.txt";
+            if(File.Exists(existingSet) && !string.IsNullOrEmpty(JsonUtility.FromJson<HeroAnimationSetData>(File.ReadAllText(existingSet)).AtlasResource))
+            {ZatodAtlasImport.ApplyResources(new[]{resource});return;}
             string manifestPath="Assets/Zatod/Art/Imported/"+resource+"/bake-manifest.txt";
             var manifest=JsonUtility.FromJson<ZatodBakeManifest>(File.ReadAllText(manifestPath));
             if(manifest.Sheets.Select(s=>s.Path).Distinct(StringComparer.Ordinal).Count()!=manifest.Sheets.Length ||

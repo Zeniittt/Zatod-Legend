@@ -32,7 +32,12 @@ namespace Zatod.Presentation
             if(string.IsNullOrEmpty(resource) || paths.Contains(resource))return;
             var text=Load<TextAsset>(resource);var data=JsonUtility.FromJson<HeroAnimationSetData>(text.text);
             if(effect)Effects.Add(resource);
-            foreach(var clip in data.Clips){Load<AnimationClip>(clip.ClipResource);foreach(var cue in clip.AudioCues??new List<HeroAudioCue>())Audio(cue.Resource);}
+            if(!string.IsNullOrEmpty(data.AtlasResource))
+            {
+                var atlas=ZatodAtlasGeometry.Read(Load<TextAsset>(data.AtlasResource));
+                Load<Texture2D>(atlas.TextureResource);Load<Material>("Zatod/Atlas/AtlasSprite");
+            }
+            foreach(var clip in data.Clips){if(string.IsNullOrEmpty(data.AtlasResource))Load<AnimationClip>(clip.ClipResource);foreach(var cue in clip.AudioCues??new List<HeroAudioCue>())Audio(cue.Resource);}
         }
         void Effect(string resource){if(!string.IsNullOrEmpty(resource))Animation("Zatod/"+Path.GetFileNameWithoutExtension(resource)+"/AnimationSet",true);}
         void Skill(SkillDefinition definition)

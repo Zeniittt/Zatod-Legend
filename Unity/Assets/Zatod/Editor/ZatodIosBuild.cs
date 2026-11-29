@@ -37,6 +37,9 @@ namespace Zatod.Editor
         }
         public static int ConfigureTextures()
         {
+            // Native atlases are configured by ZatodAtlasImport. Legacy
+            // bake inputs may be archived outside Assets after the migration.
+            if(!AssetDatabase.IsValidFolder("Assets/Zatod/Art/Imported"))return 0;
             int changed=0;
             AssetDatabase.StartAssetEditing();
             try
