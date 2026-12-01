@@ -13,7 +13,7 @@ namespace Zatod.Editor
         bool ProgressionDirty=>progressionDraft!=null && JsonUtility.ToJson(progressionDraft)!=JsonUtility.ToJson(JsonUtility.FromJson<ProgressionDefinition>(progressionSource));
         [MenuItem("GameEditor/Progression")]
         public static void OpenProgression()
-        {var w=GetWindow<GameEditorWindow>();w.progressionTab=true;w.mapsTab=w.campaignTab=false;w.titleContent=new GUIContent("GameEditor");w.CreateGUI();w.Show();}
+        {var w=GetWindow<GameEditorWindow>();w.summonTab=false;w.progressionTab=true;w.mapsTab=w.campaignTab=false;w.titleContent=new GUIContent("GameEditor");w.CreateGUI();w.Show();}
         void LoadProgression(bool force=false)
         {
             if(force||string.IsNullOrEmpty(progressionJson)||!hasUnsavedChanges){progressionSource=File.ReadAllText(ProgressionDataJson.AssetPath);progressionJson=progressionSource;}

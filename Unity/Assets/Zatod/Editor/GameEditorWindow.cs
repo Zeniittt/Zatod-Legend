@@ -41,12 +41,12 @@ namespace Zatod.Editor
 
         [MenuItem("GameEditor/Star Rules")]
         public static void OpenStarRules()
-        {var w=GetWindow<GameEditorWindow>();w.progressionTab=w.campaignTab=w.mapsTab=false;w.activeTab=HeroConfigSection.StarRules;w.titleContent=new GUIContent("GameEditor");w.CreateGUI();w.Show();}
+        {var w=GetWindow<GameEditorWindow>();w.summonTab=false;w.progressionTab=w.campaignTab=w.mapsTab=false;w.activeTab=HeroConfigSection.StarRules;w.titleContent=new GUIContent("GameEditor");w.CreateGUI();w.Show();}
 
         [MenuItem("GameEditor/Craft Recipes")]
         public static void OpenCraftRecipes()
         {
-            var window=GetWindow<GameEditorWindow>();window.titleContent=new GUIContent("GameEditor");window.progressionTab=false;window.campaignTab=false;window.mapsTab=false;window.activeTab=HeroConfigSection.CraftRecipes;window.CreateGUI();window.Show();
+            var window=GetWindow<GameEditorWindow>();window.titleContent=new GUIContent("GameEditor");window.summonTab=false;window.progressionTab=false;window.campaignTab=false;window.mapsTab=false;window.activeTab=HeroConfigSection.CraftRecipes;window.CreateGUI();window.Show();
         }
         public void CreateGUI()
         {
@@ -68,7 +68,7 @@ namespace Zatod.Editor
                 try { draft = JsonUtility.FromJson<HeroCatalogData>(draftJson); }
                 catch { draft = null; }
             }
-            LoadProgression();
+            LoadProgression();LoadSummon();
             if(string.IsNullOrEmpty(campaignJson) || !hasUnsavedChanges){campaignSourceJson=File.ReadAllText(CampaignDataJson.AssetPath);campaignJson=campaignSourceJson;}
             campaignDraft=JsonUtility.FromJson<CampaignDefinition>(campaignJson);
             try{if(worldDocuments==null || !hasUnsavedChanges)worldDocuments=WorldConfigFileStore.Read();}catch(Exception error){loadError=error.Message;}
@@ -103,23 +103,26 @@ namespace Zatod.Editor
             var columns = new VisualElement(); columns.AddToClassList("columns"); rootVisualElement.Add(columns);
             var authoring = new VisualElement(); authoring.AddToClassList("authoring"); columns.Add(authoring);
             if(mapsTab && worldDocuments!=null)DrawObject(authoring,worldDocuments.Index,"SchemaVersion","ConfigVersion");
-            else if(draft!=null)DrawObject(authoring,draft,activeTab==HeroConfigSection.StarRules?new[]{"SchemaVersion","ConfigVersion","MaxHeroStars"}:new[]{"SchemaVersion","ConfigVersion"});
+            else if(draft!=null && !summonTab)DrawObject(authoring,draft,activeTab==HeroConfigSection.StarRules?new[]{"SchemaVersion","ConfigVersion","MaxHeroStars"}:new[]{"SchemaVersion","ConfigVersion"});
             var tabs = new VisualElement { name = "config-tabs" }; tabs.AddToClassList("config-tabs"); authoring.Add(tabs);
             foreach (var section in HeroDataJson.Sections)
             {
                 var selectedSection = section;
                 var tab = Button(section.ToString(), "tab-" + section, () =>
                 {
-                    progressionTab=false;campaignTab=false;mapsTab=false;activeTab = selectedSection;
+                    summonTab=false;progressionTab=false;campaignTab=false;mapsTab=false;activeTab = selectedSection;
                     BuildUi();
                 });
                 tab.AddToClassList("config-tab");
                 if (section == activeTab && !campaignTab && !mapsTab && !progressionTab) tab.AddToClassList("config-tab-active");
                 tabs.Add(tab);
             }
-            var campaignButton=Button("Campaign", "tab-Campaign",()=>{progressionTab=false;mapsTab=false;campaignTab=true;BuildUi();});campaignButton.AddToClassList("config-tab");if(campaignTab && !mapsTab)campaignButton.AddToClassList("config-tab-active");tabs.Add(campaignButton);
-            var mapsButton=Button("Maps","tab-Maps",()=>{progressionTab=false;mapsTab=true;campaignTab=false;BuildUi();});mapsButton.AddToClassList("config-tab");if(mapsTab)mapsButton.AddToClassList("config-tab-active");tabs.Add(mapsButton);
-            var progressionButton=Button("Progression","tab-Progression",()=>{progressionTab=true;mapsTab=campaignTab=false;BuildUi();});progressionButton.AddToClassList("config-tab");if(progressionTab)progressionButton.AddToClassList("config-tab-active");tabs.Add(progressionButton);
+            var campaignButton=Button("Campaign", "tab-Campaign",()=>{summonTab=false;progressionTab=false;mapsTab=false;campaignTab=true;BuildUi();});campaignButton.AddToClassList("config-tab");if(campaignTab && !mapsTab)campaignButton.AddToClassList("config-tab-active");tabs.Add(campaignButton);
+            var mapsButton=Button("Maps","tab-Maps",()=>{summonTab=false;progressionTab=false;mapsTab=true;campaignTab=false;BuildUi();});mapsButton.AddToClassList("config-tab");if(mapsTab)mapsButton.AddToClassList("config-tab-active");tabs.Add(mapsButton);
+            var progressionButton=Button("Progression","tab-Progression",()=>{summonTab=false;progressionTab=true;mapsTab=campaignTab=false;BuildUi();});progressionButton.AddToClassList("config-tab");if(progressionTab)progressionButton.AddToClassList("config-tab-active");tabs.Add(progressionButton);
+            var summonButton=Button("Summon","tab-Summon",()=>{summonTab=true;progressionTab=mapsTab=campaignTab=false;BuildUi();});
+            summonButton.AddToClassList("config-tab");if(summonTab)summonButton.AddToClassList("config-tab-active");tabs.Add(summonButton);
+            if(summonTab){DrawSummon(authoring);return;}
             if(progressionTab){DrawProgression(authoring);return;}
             if(mapsTab){DrawMaps(authoring);return;}
             if(campaignTab){var campaignPage=new ScrollView{name="page-Campaign"};campaignPage.AddToClassList("tab-page");authoring.Add(campaignPage);campaignPage.Add(new Label(CampaignDataJson.AssetPath));DrawObject(campaignPage,campaignDraft);return;}
@@ -303,7 +306,7 @@ namespace Zatod.Editor
             if (entry is string text) return text;
             var nameField=entry.GetType().GetField("Name");var idField=entry.GetType().GetField("ItemId")??entry.GetType().GetField("Id");
             if(nameField!=null && !string.IsNullOrEmpty(nameField.GetValue(entry) as string))return nameField.GetValue(entry)+" ["+idField?.GetValue(entry)+"]";
-            foreach (string name in new[] { "ItemId", "Id", "StatId", "Name", "SourceId", "Kind" })
+            foreach (string name in new[] { "HeroId", "ItemId", "Id", "StatId", "Name", "SourceId", "Kind" })
             {
                 var field = entry.GetType().GetField(name);
                 if (field != null && !string.IsNullOrEmpty(Convert.ToString(field.GetValue(entry)))) return Convert.ToString(field.GetValue(entry));
@@ -313,6 +316,7 @@ namespace Zatod.Editor
 
         void Edited()
         {
+            if(summonTab){summonJson=JsonUtility.ToJson(summonDraft,true);UpdateDirtyState();SetStatus("SUMMON DRAFT / Validate and save config.");return;}
             if(progressionTab){progressionJson=JsonUtility.ToJson(progressionDraft,true);UpdateDirtyState();SetStatus("PROGRESSION DRAFT / Validate and save config.");return;}
             if(mapsTab){UpdateDirtyState();SetStatus("MAP DRAFT / Validate and save maps. Coordinates remain local to the island.");return;}
             draftJson = JsonUtility.ToJson(draft, true);
@@ -389,10 +393,11 @@ namespace Zatod.Editor
             Guard(() =>
             {
                 var catalog=new HeroCatalog(draft);var campaign=new CampaignCatalog(campaignDraft,catalog);
-                new ProgressionCatalog(progressionDraft);
+                new ProgressionCatalog(progressionDraft);new SummonCatalog(summonDraft,catalog);
                 if(FilesChanged())throw new IOException("Config files changed on disk. Draft preserved; reload before saving.");
                 var transaction=new ConfigFileTransaction();
                 var nextHeroes=HeroDirty?HeroConfigFileStore.PrepareSave(draft,sourceDocuments,transaction):sourceDocuments;
+                if(SummonDirty)transaction.Add(SummonDataJson.AssetPath,summonSource,JsonUtility.ToJson(summonDraft,true));
                 bool saveProgression=ProgressionDirty;
                 if(saveProgression)
                     transaction.Add(ProgressionDataJson.AssetPath,progressionSource,JsonUtility.ToJson(progressionDraft,true));
@@ -402,6 +407,7 @@ namespace Zatod.Editor
                 sourceDocuments=nextHeroes;
                 campaignSourceJson=campaignJson=transaction.SavedText(CampaignDataJson.AssetPath,campaignSourceJson);
                 progressionSource=progressionJson=transaction.SavedText(ProgressionDataJson.AssetPath,progressionSource);
+                summonSource=summonJson=transaction.SavedText(SummonDataJson.AssetPath,summonSource);
                 WorldConfigFileStore.AcceptSaved(worldDocuments,transaction);
                 sourceJson = draftJson = HeroDataJson.WriteCatalog(draft); UpdateDirtyState();
                 transaction.ImportAssets();
@@ -430,7 +436,7 @@ namespace Zatod.Editor
                 sourceDocuments = documents;
                 sourceJson = draftJson = HeroDataJson.WriteCatalog(draft); hasUnsavedChanges = false;
                 campaignSourceJson=campaignJson=File.ReadAllText(CampaignDataJson.AssetPath);campaignDraft=JsonUtility.FromJson<CampaignDefinition>(campaignJson);
-                worldDocuments=WorldConfigFileStore.Read();LoadProgression(true);
+                worldDocuments=WorldConfigFileStore.Read();LoadProgression(true);LoadSummon(true);
                 BuildUi(); SetStatus("LOADED / " + (mapsTab ? worldDocuments.Index.ConfigVersion : draft.ConfigVersion));
             });
         }
@@ -439,7 +445,7 @@ namespace Zatod.Editor
         {
             if(sourceDocuments==null)return true;
             var disk=HeroConfigFileStore.ReadExisting();
-            return HeroDataJson.Sections.Any(section=>disk.Get(section)!=sourceDocuments.Get(section)) || File.ReadAllText(CampaignDataJson.AssetPath)!=campaignSourceJson || WorldConfigFileStore.FilesChanged(worldDocuments) || File.ReadAllText(ProgressionDataJson.AssetPath)!=progressionSource;
+            return HeroDataJson.Sections.Any(section=>disk.Get(section)!=sourceDocuments.Get(section)) || File.ReadAllText(CampaignDataJson.AssetPath)!=campaignSourceJson || WorldConfigFileStore.FilesChanged(worldDocuments) || File.ReadAllText(ProgressionDataJson.AssetPath)!=progressionSource || File.ReadAllText(SummonDataJson.AssetPath)!=summonSource;
         }
         void OnFocus(){if(draft!=null)ReloadIfClean();}
         void OnProjectChange(){if(draft!=null)ReloadIfClean();}

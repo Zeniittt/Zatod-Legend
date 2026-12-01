@@ -1,0 +1,3070 @@
+{
+  "date": "2026-12-01",
+  "scope": "Asset/source inspection only; no Unity import, gameplay or UI implementation.",
+  "locale_resolution": [
+    "patch/en",
+    "patch",
+    "install/en",
+    "install"
+  ],
+  "source_code": {
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua": "1ba306541d607b38d1275e0481cbd14036ad05a5295d6063fac269abbcf0f5fa",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonWishWindow.lua": "5de12b6da8688b3b454a2afd0c5ec7e0a7a815e855e7736750bdc0639bb03860",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua": "225845701290e7820d73fa7d11144069172617c1190f8ae591edf40bad07d79f",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua": "77b335ea6eb8dc57b49e06e303469d165ddab3ebd286042bda9dd8eb7636efe6",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRecordWin.lua": "076ca291f07ade3b8bdd8df8df9c751a1f32d7a3bcd7daf871beb3e3488862ce",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRuleTips.lua": "2f98ce55520859fa1a12d9c141133710c2c789c0088587dc4c5f8eb892e8a187",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua": "d5fb6bab271cb732bffae44a69a0017746cb13f184ed0069713b7098acbe7728",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua": "ad807f3063748a8c47fa8fb585a925fd34bdcae57321b111983639ef3524c703",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua": "e7c2b43254986b7517b26a5c77887cbb7cd729e99435de44663f872256048cfa",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua": "fbfcbb22929dbd609d24a7b6edb2cfc97c832a9844ecc4950204fceabc8a3ebd",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua": "3c55b9d830b89cab8e55bb7eca575ff0b5e1fe4a8387713b9d4ba67693f0d1d8",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua": "cfced7e2d24b32ada20043e2baa32d5c0c959261e3210aeb773c55db86f7607f",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordItem.lua": "b9efffaf8aa99e3dec761e4a3adfe1582e4800b280aaa7090556e37009a128d1",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua": "8783829fb330d19027369e09e19347bba58f1528bd11024ea146b33b50b9fd54"
+  },
+  "reference_image": {
+    "path": "docs/reference/d41-summon-ui/reference.png",
+    "sha256": "01e37509c4dc0994c7f0b220be57a49cfaad89d6827ed10df53b59a68dc1a86d",
+    "size": [
+      1792,
+      828
+    ]
+  },
+  "images": [
+    {
+      "resource": "UI/DOTA-ITEM/958.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/DOTA-ITEM/958.jpg",
+      "sha256": "c6cb82ab0ad7f0093e5b5202d231d2703294ca2c896a7904f24c5b4cda55ced3",
+      "size": [
+        140,
+        140
+      ],
+      "references": []
+    },
+    {
+      "resource": "UI/alpha/1080P/activity/activity_str_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/activity/activity_str_bg.png",
+      "sha256": "601a4200b4d553870788201fc494939159f633d89c65234d2465ebaf68d0f8b6",
+      "size": [
+        96,
+        71
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 784
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/activity/login_gift/login_gift_item_icon.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/activity/login_gift/login_gift_item_icon.png",
+      "sha256": "87eb4bac8d8781f4850b9f89c98de8e06ae8778034c97281b2d59f07fab70ccf",
+      "size": [
+        46,
+        47
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2528
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2831
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3320
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/battle/battle_prepare_txt_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/battle/battle_prepare_txt_bg.png",
+      "sha256": "dba46917f237ffde1c816464764794857da6543d7b8e697746194136d3fb586d",
+      "size": [
+        268,
+        50
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 155
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 176
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 99
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/bg/summon_bg.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/bg/summon_bg.jpg",
+      "sha256": "8693c0460dd488e3871c6ea989f6ab06adea8ac44939a5f4a6c780a8ef384c07",
+      "size": [
+        2340,
+        1080
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/bg/summon_bg1.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/bg/summon_bg1.jpg",
+      "sha256": "e9867f94eded49e8b48e0f6f9d309ffd1b4f9e96d22ca2c8f092d45e1e9624cd",
+      "size": [
+        2340,
+        1080
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/bg/summon_timely_extra.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/bg/summon_timely_extra.png",
+      "sha256": "67ab2b5ae2a2c0e4bc0558c3013e4bdcb48bd42d1e7d0a72f387f2ce1ea9d841",
+      "size": [
+        569,
+        313
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 132
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 135
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/break_butt.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/break_butt.png",
+      "sha256": "3ab4631c1f856f1710104e9da9e936e8042fd2f47cc2b969a2ff636c9817c3c2",
+      "size": [
+        74,
+        71
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonWishWindow.lua",
+          "line": 256
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/break_butt_bj.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/break_butt_bj.png",
+      "sha256": "f9fef8d70fd512c3d97aec7201d9bf10c7f0b8743d4e0e70e1f4178392ef9179",
+      "size": [
+        108,
+        110
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonWishWindow.lua",
+          "line": 248
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/btn_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/btn_bg.png",
+      "sha256": "43022390e297badb0f5ff1da975f9fb1799b1492b7f79a495b21d04d54456fc5",
+      "size": [
+        75,
+        75
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 180
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 185
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/button_a_butt.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/button_a_butt.png",
+      "sha256": "4b395351ddd6f7e6b76e6e147357c9f950caf139f7253b7d2ca83bbc320491c5",
+      "size": [
+        231,
+        98
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 74
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 80
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 102
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 108
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 122
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 128
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 75
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 80
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 122
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 127
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 75
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 80
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 122
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 127
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/digit_red_tag_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/digit_red_tag_bg.png",
+      "sha256": "be4c17aed49cc17a72016b75f8f5038c9a94f0a72d47599bdd4479e172a2219d",
+      "size": [
+        29,
+        30
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 341
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 349
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 364
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 383
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 391
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 1790
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 1798
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/equip_soulstone_tag.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/equip_soulstone_tag.png",
+      "sha256": "5ce25d65ee0e40c47d4d6b7225ab127f8514255d5c2d6ca7381d3eac10104d06",
+      "size": [
+        23,
+        26
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 149
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/frame/equip_frame_green.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/frame/equip_frame_green.png",
+      "sha256": "91befdf26f9cfad9de10624f6d737f730f1ebe14cbf1be7e41d22253d15d192b",
+      "size": [
+        180,
+        180
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1889
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1955
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2042
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2108
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2174
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2264
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/icon_rule_point_1.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/icon_rule_point_1.png",
+      "sha256": "1689b2427598e2e74d382cfce1580947ea5fc698523499196b2523582b82c745",
+      "size": [
+        32,
+        32
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRuleTips.lua",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/icon_rule_point_2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/icon_rule_point_2.png",
+      "sha256": "9676a628bb4a410f08f14cc463483ae0ce7479401604e6e99dc9a3f40012615e",
+      "size": [
+        32,
+        32
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRuleTips.lua",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/line_2b.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/line_2b.png",
+      "sha256": "e57b4dd4df7ab459d488c84248799c511e779562ed967e5b8d69398c2fa3a34b",
+      "size": [
+        134,
+        25
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 59
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 80
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua",
+          "line": 125
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua",
+          "line": 165
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/mail_bj9_1.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/mail_bj9_1.png",
+      "sha256": "c493acd7e73cf44400e65936b30c630997f51cd5f13feb74e3522907616e0114",
+      "size": [
+        78,
+        443
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 14
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/main_vit_tips.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/main_vit_tips.png",
+      "sha256": "19f0490d1bb30a931fa3900f6cb4174f6a4eeb299307038e69c4827847d0402b",
+      "size": [
+        103,
+        61
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/common/rule_butt.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/common/rule_butt.png",
+      "sha256": "82127c07df14f04a8c4d09239ccd5df9ed20732b124723ca6cb10a6437b1cd23",
+      "size": [
+        18,
+        49
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 212
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2810
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/crusade/btn_share.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/crusade/btn_share.png",
+      "sha256": "6dfb830f6ed8e48329f4a2baa00c5e7ae2dd7adf02b40d6a31456f5c2c3dd40f",
+      "size": [
+        63,
+        60
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 319
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/dreamland/rule_butt_bj.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/dreamland/rule_butt_bj.png",
+      "sha256": "1354a636af3b0a99607f1d32f63e24ce9431f620d74cf2909bc0fc5079176983",
+      "size": [
+        53,
+        53
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 48
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/icon/destiny_ticket.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/icon/destiny_ticket.png",
+      "sha256": "0e31b36033f600bc28a6669f1623fc96822dc6912a2442da597fd752549ff953",
+      "size": [
+        38,
+        48
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 27
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 51
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 44
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/icon/diamond.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/icon/diamond.png",
+      "sha256": "ba14d307ed3402fdfb605695c4f5bea9f2df26e8a26ec4aca3a1cbaba25759ba",
+      "size": [
+        56,
+        56
+      ],
+      "references": []
+    },
+    {
+      "resource": "UI/alpha/1080P/icon/herodetail_soulstone_icon.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/icon/herodetail_soulstone_icon.png",
+      "sha256": "d04d448dbb431f99722c0313de42214dad786e6c59c342d50320467101a28caf",
+      "size": [
+        42,
+        49
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 124
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 250
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/icon/soulchest_ticket.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/icon/soulchest_ticket.png",
+      "sha256": "31f80127bfe050d61a7621c5d13abafbe8ec6f063c6853a416bbcd1ec01bd3f1",
+      "size": [
+        37,
+        47
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 21
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 45
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 248
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 337
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 180
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 180
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/icon/summontimely_ticket.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/icon/summontimely_ticket.png",
+      "sha256": "ec966c8de0327dee05119164df3e93b8cc848e3cd29c31df575e4471c7e19a6a",
+      "size": [
+        42,
+        55
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 33
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 39
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 53
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 47
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/package/selected.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/package/selected.png",
+      "sha256": "439c096bcd5d6930cbe178560905aa63481d906c91755e620f97e66bc81ef4ef",
+      "size": [
+        107,
+        94
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 486
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 602
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 1139
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 1324
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 1380
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 1899
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonWishWindow.lua",
+          "line": 434
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/scale9/scale9_1.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/scale9/scale9_1.png",
+      "sha256": "dba46917f237ffde1c816464764794857da6543d7b8e697746194136d3fb586d",
+      "size": [
+        268,
+        50
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 341
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/card_quality_white.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/card_quality_white.png",
+      "sha256": "a4eb7c0a37dca314d870b806a44f7a7ef42454c05b65a415a50a25b017721883",
+      "size": [
+        540,
+        932
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 340
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/get_new_hero_bar.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/get_new_hero_bar.png",
+      "sha256": "6b5fcb0e4c752d961c5c26bcbffdb2c53edc5a8a3790ee6b7531fd1f4e1663c2",
+      "size": [
+        435,
+        95
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 135
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/hero.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/hero.png",
+      "sha256": "4bca6e296191047a931136567fedaead1d40411ccac0e538abbe33bebb333821",
+      "size": [
+        76,
+        85
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1256
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/hero_blue_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/hero_blue_bg.png",
+      "sha256": "3fa1d97b61d2beac54d4a7f0f9d0272605071005f605f11081d9d8061c062ab5",
+      "size": [
+        367,
+        244
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 81
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/hero_golden_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/hero_golden_bg.png",
+      "sha256": "977726a80cc273103dac4aa107a385a6cd9c014bf90766ae27faf299f801c304",
+      "size": [
+        367,
+        244
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/hero_icon_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/hero_icon_bg.png",
+      "sha256": "fffa8423c73fc37dad2ddf4a387861d432bf06896c63d4f516c497d4139ad04b",
+      "size": [
+        142,
+        138
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 508
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 512
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 575
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 579
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/hero_new_tag.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/hero_new_tag.png",
+      "sha256": "d00ba3d9249d68eac140a631a7f9552870675f6ac7b8897bea3c524078771bce",
+      "size": [
+        109,
+        70
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 191
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 226
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 231
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 269
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/hero_purple_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/hero_purple_bg.png",
+      "sha256": "34bf2f984ffa9913c3423520828d4e7ee93b25886b1c63c1be8c0a9539f044be",
+      "size": [
+        367,
+        244
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 82
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/item_num_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/item_num_bg.png",
+      "sha256": "705f566a40536e3268ab48c890626300de17b6254ae7889ceb2bb56c2590c9d8",
+      "size": [
+        186,
+        36
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua",
+          "line": 120
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/pvp_battle_lock.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/pvp_battle_lock.png",
+      "sha256": "e4d672a5c3bc22773a9e086ba1d94f6b862d575c1a2c88113e28f8a51b87c93a",
+      "size": [
+        93,
+        93
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2243
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2285
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record.png",
+      "sha256": "bd6eec0e7771f2c7bb2c7cc7df62eb8dc7db7670bfbeee30f7fcf3d32dea87cf",
+      "size": [
+        1209,
+        74
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordItem.lua",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_arrow_down.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_arrow_down.png",
+      "sha256": "0fae9afc8c730f5d0a77e51815483ebb1ee36f057eb77488c01621b3eb583ce0",
+      "size": [
+        37,
+        22
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRecordWin.lua",
+          "line": 231
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 346
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_arrow_up.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_arrow_up.png",
+      "sha256": "7ee821382f4081f0bdab8477ccea4248be5c172179b903eb82d8e1f380ea6780",
+      "size": [
+        37,
+        22
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRecordWin.lua",
+          "line": 231
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_bg.png",
+      "sha256": "5d18466073d4a2a9d43f2cb08f8f18ecaf4cb9ef6559874f59e7557eb6241b63",
+      "size": [
+        98,
+        100
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 166
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_icon.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_icon.png",
+      "sha256": "980890384db26fb33d7f5eae03840512214c12bf593dee07f37ccbe7d63f9206",
+      "size": [
+        87,
+        85
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 998
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_select_button1.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_select_button1.png",
+      "sha256": "aa562f4f8758c6f85ccbd7affab9aa2d485181b88afc4978ec722ddab8ce540e",
+      "size": [
+        64,
+        63
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRecordWin.lua",
+          "line": 234
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_select_button2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_select_button2.png",
+      "sha256": "f20041f0b75c5e5e51bac5f04d44e586fb343e965511d02e115a747f52739bed",
+      "size": [
+        64,
+        63
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRecordWin.lua",
+          "line": 237
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 306
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_tab_choose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_tab_choose.png",
+      "sha256": "0a9161e5cf9d7d49059d08d273820872f79e25f7dd5deab1932c6525e284790a",
+      "size": [
+        320,
+        96
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 367
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/record/summon_record_title_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/record/summon_record_title_bg.png",
+      "sha256": "858f843156339992f44f82897381368f7aa2611d123e4e9c0f8bcfe7d2f1e78a",
+      "size": [
+        1209,
+        74
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRecordWin.lua",
+          "line": 125
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/reward_bg_big.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/reward_bg_big.png",
+      "sha256": "3661a019d30cca9d9d9b52b8442b8e2994941cd30246937e4e3f3783edc30d20",
+      "size": [
+        1978,
+        888
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/reward_bg_min.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/reward_bg_min.png",
+      "sha256": "2f7009faf3ead391d6546eaf254f20959d20c832170af6da985c3cc85f3f1787",
+      "size": [
+        1684,
+        660
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/reward_text.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summon/reward_text.png",
+      "sha256": "cfb1aef008446f79bde9fbba4c42bdda2c9293b644746a2e761a77c99b1b96fd",
+      "size": [
+        286,
+        62
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardsWindow.lua",
+          "line": 225
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonOneRewardWindow.lua",
+          "line": 225
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/reward_title_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/reward_title_bg.png",
+      "sha256": "88c7cd4d0d5b7ef1c05f7ec0c6b150fc430f8cde16b6d4be822dfcaab466b471",
+      "size": [
+        286,
+        99
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/rule_btn.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/rule_btn.png",
+      "sha256": "966e1d58f75cf351600f6c2fd8e5e772cd938041b0657610c3e37e12b1f1139f",
+      "size": [
+        63,
+        63
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2351
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/rule_tip_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/rule_tip_bg.png",
+      "sha256": "6f548f727185eeedfa75be7e0b3d8bdadc63080f5f451f83afb402cb75f63e5d",
+      "size": [
+        1049,
+        439
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua",
+          "line": 252
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/screen_icon_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/screen_icon_bg.png",
+      "sha256": "a92509cc8d18b1fd829c83ad83b6d6d14ce9e81f598714cf900b1688c61300af",
+      "size": [
+        1013,
+        933
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/skip_btn.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/skip_btn.png",
+      "sha256": "c44ec992db5d00df408269b3cb9497e6db5fcc5057b37403ad7070cde969a58d",
+      "size": [
+        169,
+        80
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 131
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 135
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 111
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 115
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/summon_hero_pass.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/summon_hero_pass.png",
+      "sha256": "cad92c2e06fec1ba96ec02e276463e4330d7b6231197c3333eee45ea5314b6ae",
+      "size": [
+        136,
+        44
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 774
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonWishWindow.lua",
+          "line": 440
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/summon_hero_star_max.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/summon_hero_star_max.png",
+      "sha256": "84f490f859c25f38d380870507bb11a4b67f1a6efcb65d61a03850b33db82933",
+      "size": [
+        136,
+        44
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 753
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonWishWindow.lua",
+          "line": 414
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/summon_list_add.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/summon_list_add.png",
+      "sha256": "338840e0c59ba8d86c50436da33652981f3d767a800c7c9dd10fc04ba9ad2910",
+      "size": [
+        74,
+        72
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 788
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 789
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 298
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 319
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 361
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/summon_rule_arrow.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/summon_rule_arrow.png",
+      "sha256": "652c65ce2bd760ba62bc05e6e2859bb4b4625e5382ccea82763ddf7f1b05adc2",
+      "size": [
+        115,
+        99
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua",
+          "line": 210
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRuleTips.lua",
+          "line": 231
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/summon_soulstone_progress.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/summon_soulstone_progress.png",
+      "sha256": "3f9450f07da8123b9c4b574b7cb17996f133babea382ded71ea6b38f6fde2a2c",
+      "size": [
+        113,
+        37
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 130
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 136
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/summon_soulstone_progress_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/summon_soulstone_progress_bg.png",
+      "sha256": "ff79df253c57b8fd1690b0408c5139e9f615a70c352789df916f1e315de95404",
+      "size": [
+        177,
+        49
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 127
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_beginner_choose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_beginner_choose.png",
+      "sha256": "7cde450e274a779329e01d1a90b7ad0efb3962b7afa659ca29da851a10f2b6a4",
+      "size": [
+        177,
+        173
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1430
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_beginner_unchoose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_beginner_unchoose.png",
+      "sha256": "96f4baddd34c08b59af20fa2fe9e8a5f3e8c86ed4b31a730c166c2a000f74cb0",
+      "size": [
+        177,
+        173
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 598
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_destiny_choose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_destiny_choose.png",
+      "sha256": "3e2b6625af7693ca741dde940e26ca3675e0cb2c0174db0d111caef346f39baf",
+      "size": [
+        177,
+        173
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 619
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_destiny_unchoose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_destiny_unchoose.png",
+      "sha256": "e5ce5d72b1e938802f2da54e0385d33e6142fada1a595b82766b1eabf7005924",
+      "size": [
+        177,
+        173
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 292
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_normal.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_normal.png",
+      "sha256": "019b332a927a708d9ea1a47db2655e368f18c90351ae9e97a2da3e42ccd1d203",
+      "size": [
+        98,
+        101
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 430
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 458
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 486
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 514
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_selected.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_selected.png",
+      "sha256": "5962839f4b52673cf07061804600436dbcf0e7b31fdd4528a9515ad71a5bbb53",
+      "size": [
+        98,
+        101
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 435
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 463
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 491
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 519
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 539
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 608
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 653
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 698
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_summon_choose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_summon_choose.png",
+      "sha256": "f98d8a5fb1933e467ad9ba40992f078eedf35ea5e8b5c1a6ad0200c473a327cd",
+      "size": [
+        176,
+        182
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 764
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_summon_unchoose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_summon_unchoose.png",
+      "sha256": "6a69d3c42e9d0a50e5f5f3c94241104d74c32e66cd49b62dd7b3e757bba434fb",
+      "size": [
+        176,
+        182
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 381
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_timely_choose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_timely_choose.png",
+      "sha256": "af13c92d3acb40556547ae16b056468aca14b531179bc87ab7e9d7f49748b47e",
+      "size": [
+        184,
+        175
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 805
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tab_timely_unchoose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tab_timely_unchoose.png",
+      "sha256": "e7ba5ef51c872e8ae87cf2a2b0ac6b549178b0fae0ad5bd362c8a104cf16864d",
+      "size": [
+        184,
+        175
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 401
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tavern_get_hero_bg_blue.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tavern_get_hero_bg_blue.jpg",
+      "sha256": "9b300726b1889b3f6a5102f54e4a3d545261d6fc9a174cded8e69ab0d1eaaa47",
+      "size": [
+        1920,
+        886
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 71
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tavern_get_hero_bg_golden.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tavern_get_hero_bg_golden.jpg",
+      "sha256": "c1f924bf0728b817294a58a140cc4d00b1c12a226b44b5bed0eb6f25f0dea43e",
+      "size": [
+        1920,
+        886
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tavern_get_hero_bg_green.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tavern_get_hero_bg_green.jpg",
+      "sha256": "9a0e08fd6d98d28f38d18588836401b124423304ab2a889579cbe325ecf84fdb",
+      "size": [
+        1920,
+        886
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 67
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tavern_get_hero_bg_purple.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tavern_get_hero_bg_purple.jpg",
+      "sha256": "92307293c6d0eaa26042aef80ac66316ad0823a7917e855e5962a9c3d330bb32",
+      "size": [
+        1920,
+        886
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/tavern_get_item_bg_light_white.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/tavern_get_item_bg_light_white.png",
+      "sha256": "5292ae313784c970c8dc79ded79816698fd6fcb2c83817946ec862ce63c113c1",
+      "size": [
+        137,
+        137
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 178
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/text.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summon/text.png",
+      "sha256": "2642114ef0390de07b33a72722a3f715800d269378afc9c10d99d3b5684b9d11",
+      "size": [
+        1002,
+        89
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1059
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/text_4.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summon/text_4.png",
+      "sha256": "8eb72cfef2e285d1d9f47127f9c4470aa5a25c8472ee8b2d0bfb1212d42339f5",
+      "size": [
+        1209,
+        90
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1019
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/text_got_hero.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/text_got_hero.png",
+      "sha256": "6b9c8050a795756d10322e2c19e6063e1568600c7caafa350bb007d16ddd5154",
+      "size": [
+        711,
+        155
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 213
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 156
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/text_got_title.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/text_got_title.png",
+      "sha256": "71ff3a4bfba9230633ad3ddafbdd5aa6da778327a8e51888cc2f413408ecc910",
+      "size": [
+        443,
+        153
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 166
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/text_wish_list.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/text_wish_list.png",
+      "sha256": "376699ae34b112ba1b3dfc7e90f95556d0810989dc357d74810bb126c4def3a9",
+      "size": [
+        190,
+        71
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1475
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/title.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summon/title.png",
+      "sha256": "e87b53f96f88f564b1171b58f853518370cf40eb8022e74275b38223230786d5",
+      "size": [
+        1349,
+        515
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 484
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/transform.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/transform.png",
+      "sha256": "c777ae0b13107f78486770de1a50b4e979687549e34562ad5d5d70c54dd2e43d",
+      "size": [
+        43,
+        43
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 698
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1718
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/transform2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/transform2.png",
+      "sha256": "ee5877e722293e498b22828752856625de5c2155114b5b7ad59916cdc99d4a82",
+      "size": [
+        43,
+        43
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2417
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2438
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/transform_btn.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/transform_btn.png",
+      "sha256": "ba38e7169dee6d19275b07362f1be05e81241c2eb1cf633895d37a00f5844951",
+      "size": [
+        90,
+        92
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 444
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 449
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1168
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1173
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/transform_btn2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/transform_btn2.png",
+      "sha256": "4d0343983551807db64638d5e709f6ba3820493aa211fe63186735d3f8e27ee3",
+      "size": [
+        90,
+        92
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 719
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1739
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/unknow_hero_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/unknow_hero_bg.png",
+      "sha256": "abda2b4e05c0008a94eb418ec1eba8cbfa9ae7587c6369741687ae421652b338",
+      "size": [
+        163,
+        164
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1520
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1541
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 235
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 256
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_bg.png",
+      "sha256": "e05d5b65816e655287089b6abfdf82170ee38868ce36b3fc6843a355a5c08f42",
+      "size": [
+        1000,
+        970
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_bg2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_bg2.png",
+      "sha256": "f561c1c6aec43c80219ed014f67a36adb6f8a5647fa2b9969f3edeafb5a29995",
+      "size": [
+        97,
+        122
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 278
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_bg4.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_bg4.png",
+      "sha256": "45e15758c24242cc4caa9d2ca556e32231daa6800e2466be22c41577152f38b0",
+      "size": [
+        50,
+        720
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 383
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_icon_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_icon_bg.png",
+      "sha256": "46baeef3014f8a0ba16bc2a7f963d769869bb6b92cc225978a3fb330b4a4d168",
+      "size": [
+        76,
+        77
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1080
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_scene_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_scene_bg.png",
+      "sha256": "fa432b583cfc3cd212366b0b1700e5edeafc571bec70386cc2675db74618bed4",
+      "size": [
+        1287,
+        382
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 867
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_str_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_str_bg.png",
+      "sha256": "a1dd2385f1786df9768ca3ded38898aeff5c474066b398b85c2e206458ba6375",
+      "size": [
+        333,
+        57
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1120
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_title_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_title_bg.png",
+      "sha256": "33fc495ba999d4d6950296338017a7a7fa8c58924deb217e11ce1884ccd6c45f",
+      "size": [
+        1304,
+        218
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summon/wish_title_bg_global.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summon/wish_title_bg_global.png",
+      "sha256": "234c201284000d005d16e96a2ad3b16de4682b00b773512263f1cb1300238851",
+      "size": [
+        1304,
+        218
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonWishWindow.lua",
+          "line": 147
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonbeginner/beignner_hero_ukw.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summonbeginner/beignner_hero_ukw.png",
+      "sha256": "5267b12dc9c50a87ec4dff70568376312637de191b58893a0af1f3fe9304ad48",
+      "size": [
+        163,
+        164
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1847
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3067
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonbeginner/beignner_reward_unchoose.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summonbeginner/beignner_reward_unchoose.png",
+      "sha256": "da44e883ef5ad4802cf6376abad7fe985912926ed4c2911e6c406b7548ec4f7f",
+      "size": [
+        94,
+        92
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2789
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3299
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonbeginner/beignner_title.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summonbeginner/beignner_title.png",
+      "sha256": "c522b2ee37b12791493e0fe4ea9dbf94a1c382d2054ae5133dae014c267c5ad5",
+      "size": [
+        876,
+        123
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2726
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonbeginner/beignner_title_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summonbeginner/beignner_title_bg.png",
+      "sha256": "351fb30a2504c1f8c2f4cdda123426c0f2be0c23bb51c3a35518e70baa6a4cd2",
+      "size": [
+        1131,
+        209
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1655
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3025
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_add.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summondestiny/destiny_add.png",
+      "sha256": "4f8f11293e41c82686aa5cc7f62d6a8cd14d0eb863f353bcb766070b8f4aff8f",
+      "size": [
+        74,
+        72
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 718
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2459
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_bg.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summondestiny/destiny_bg.jpg",
+      "sha256": "c50473a8f918b69fda2e5064c5a88daeba50e8f274e4cd387da47831e038bca8",
+      "size": [
+        704,
+        324
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_hero.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summondestiny/destiny_hero.png",
+      "sha256": "70f7d6c89c2eee2356a09c688ae3cbae0590b640c049eb83eb82cf10b91df511",
+      "size": [
+        163,
+        164
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1781
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_hero_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summondestiny/destiny_hero_bg.png",
+      "sha256": "49a603793de5792a5c53be8509a6181a5a2d024f9194399dea0571ad6e73e44a",
+      "size": [
+        64,
+        281
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1194
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_number_bg_1.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summondestiny/destiny_number_bg_1.png",
+      "sha256": "5d31e424a86b3179c774cf625261bf47e5704faf2ad776bc20c5a41a3dcb467d",
+      "size": [
+        90,
+        33
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1214
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1235
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1301
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1322
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1343
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1364
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_number_bg_2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summondestiny/destiny_number_bg_2.png",
+      "sha256": "1043ddf56d0cf808deac671342b32947e0e7b8f6e4962d3d1eca5d0a686e5860",
+      "size": [
+        181,
+        45
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1826
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_number_bg_3.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summondestiny/destiny_number_bg_3.png",
+      "sha256": "02943dac2f360f7e34b9876f2d2dc937dc0d75ea79d363594af73b946e860444",
+      "size": [
+        1287,
+        420
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 827
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_number_title.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summondestiny/destiny_number_title.png",
+      "sha256": "c9fa9a6bd5ab1e050cd8fa94ff112251d60b3b281d2699f86ab5ff639cea9dbb",
+      "size": [
+        414,
+        44
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1409
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summondestiny/destiny_title.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summondestiny/destiny_title.png",
+      "sha256": "c91e74519d988a47ed8a859d55680df9b59ee751782d526287bca82d29853978",
+      "size": [
+        1395,
+        641
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 532
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonrisestar/risestar_bg.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summonrisestar/risestar_bg.jpg",
+      "sha256": "5d738ade9d366c59fdfdfc5684d59de390c27c227ddd93b342a942a6d7470997",
+      "size": [
+        2340,
+        1080
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 44
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonrisestar/risestar_icon.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summonrisestar/risestar_icon.png",
+      "sha256": "c151f7cc2f2fbcc811c3e6c84ddf5f32dd5b586e38da6d74cc21c4419899fa2f",
+      "size": [
+        179,
+        168
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2959
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonrisestar/risestar_icon2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summonrisestar/risestar_icon2.png",
+      "sha256": "64657a9eebd7ad33f539f2104735f49d1740c3162b38c5be68f8d19839d07909",
+      "size": [
+        179,
+        168
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2923
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summonrisestar/risestar_title.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summonrisestar/risestar_title.png",
+      "sha256": "09fa4c56c4f2fedc927bc9d43bcfc645bf7eac965cb1e163459338af35b9c5cd",
+      "size": [
+        1389,
+        515
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3236
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/heroname/Panda_name.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/heroname/Panda_name.png",
+      "sha256": "64ede49997b4a9b014d66717568b296a1e5b7577db435137b8fdeda621a44ec0",
+      "size": [
+        214,
+        146
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1934
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2705
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3215
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/slogan/Panda_slogan.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/slogan/Panda_slogan.png",
+      "sha256": "c8bfa6fffb160e04ea94b3ead1db585a30ecb40a3d46f3653787c7d2b880456a",
+      "size": [
+        340,
+        93
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2021
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/slogan/slogan_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/slogan/slogan_bg.png",
+      "sha256": "089d91006b47f94677a51ca64ef6a0c48b3030a6962eee3014ba2247287dd219",
+      "size": [
+        1131,
+        128
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 956
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/slogan/slogan_star.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/slogan/slogan_star.png",
+      "sha256": "9d6b7c2279098bc78678ed6a8c68d4e847912fc61adf909bf76e880a38f66dbc",
+      "size": [
+        50,
+        55
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2087
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2153
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_bg.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/timely_bg.jpg",
+      "sha256": "e7f6f3ba05f96e12364c8a36d98cc5fc735846ace03f06575032047358091573",
+      "size": [
+        2340,
+        1080
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 32
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_extra_reward_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/timely_extra_reward_bg.png",
+      "sha256": "bb64ba6f19737cfea76bc641909db461fbc0a9a180baa6e2b84518dab71af821",
+      "size": [
+        270,
+        57
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2396
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2768
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3278
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_extra_reward_frame.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/timely_extra_reward_frame.png",
+      "sha256": "61a42b204af0b06ee94ba5e295096bd468dff35f136c1da4b33ad7e505a95d47",
+      "size": [
+        362,
+        248
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 977
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1676
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3046
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_extra_title_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/timely_extra_title_bg.png",
+      "sha256": "f8fbec6169bf52a803811558b51079bc2db1bf1917fa6de4179b8100b31521b7",
+      "size": [
+        235,
+        89
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2330
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2747
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3257
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_info_1.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summontimely/timely_info_1.png",
+      "sha256": "5f7a9055263cd105283d627b2e5d2293d6a27405b01fe918fddab04e33d68355",
+      "size": [
+        240,
+        122
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1697
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2639
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3173
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_info_2.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summontimely/timely_info_2.png",
+      "sha256": "69d17db8dd7b82db59d0faae75250e5fbf1dfeec71e0f14a7654ad25ffe2e512",
+      "size": [
+        120,
+        68
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1760
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2684
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3194
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_info_3.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/en/UI/alpha/1080P/summontimely/timely_info_3.png",
+      "sha256": "41cc6e3c601650c85f5cafd3f8fb59417cb64af401cc7826f67f9dd0220323f8",
+      "size": [
+        524,
+        68
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1868
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2573
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3131
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_info_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/timely_info_bg.png",
+      "sha256": "b94c56ef0b7cccc423bb6da7d32fcd67ec5e711f5ead9bc93e24fe297f574aad",
+      "size": [
+        1320,
+        283
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 911
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 1634
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3004
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/summontimely/timely_timeup_bg.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/summontimely/timely_timeup_bg.png",
+      "sha256": "b9d8568a84c30d377fc4cd23ff8e2aa86fac2dd073a0d0a109bcc653fd91cbb7",
+      "size": [
+        703,
+        55
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2000
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 2618
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonScene.lua",
+          "line": 3152
+        }
+      ]
+    },
+    {
+      "resource": "UI/alpha/1080P/taskModel/player_award_list_item_eff.png",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/alpha/1080P/taskModel/player_award_list_item_eff.png",
+      "sha256": "676946d5f7a5504765e938cc385c26460245fea9d972054bfaa264e77b456c25",
+      "size": [
+        234,
+        234
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 345
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 387
+        },
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua",
+          "line": 1794
+        }
+      ]
+    },
+    {
+      "resource": "UI/art/card_bg_big_2.jpg",
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/UI/art/card_bg_big_2.jpg",
+      "sha256": "cb177106806311af43cdd3b560a03476503d6a748b3a69289e9fea56d7651cde",
+      "size": [
+        536,
+        928
+      ],
+      "references": [
+        {
+          "file": "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/uieditor/summonRewardCardWindow.lua",
+          "line": 205
+        }
+      ]
+    }
+  ],
+  "missing_static_images": [],
+  "effects": [
+    {
+      "name": "eff_UI_SummonCircle_OpenCard",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonCircle_OpenCard.fca",
+      "sha256": "36933a9d7fff542f7f4eeb5291ced47a39c77c4f4b2485ab1cf60b6eb2c1fc17",
+      "status": "PASS",
+      "native_pages": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2000,
+          2000
+        ],
+        [
+          827,
+          827
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        4052,
+        2880
+      ],
+      "elements": 178,
+      "actions": [
+        {
+          "name": "Start_purple",
+          "frames": 154,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_green",
+          "frames": 154,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_blue",
+          "frames": 154,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_gold",
+          "frames": 184,
+          "fps": 24.0
+        },
+        {
+          "name": "Start",
+          "frames": 299,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop",
+          "frames": 299,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_blue.mp3",
+        "summon_start_gold.mp3",
+        "summon_start_green.mp3",
+        "summon_start_purple.mp3"
+      ],
+      "sample": "Artifacts/CrystalSummonAssets_20261201/normal-portal-source-sample.png"
+    },
+    {
+      "name": "eff_UI_SummonCircle_Light",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonCircle_Light.fca",
+      "sha256": "6d1ab478c335add147f8f33a39390fcd323825c901cb5aeb3014c02706e4927e",
+      "status": "PASS",
+      "native_pages": [
+        [
+          1047,
+          1047
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        1048,
+        1048
+      ],
+      "elements": 16,
+      "actions": [
+        {
+          "name": "Start_gold",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_gold_star",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop_gold_star",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_purple",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_blue",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop_gold",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop_blue",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop_purple",
+          "frames": 69,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": []
+    },
+    {
+      "name": "eff_UI_SummonCircle_OpenCard_green",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonCircle_OpenCard_green.fca",
+      "sha256": "b34069a95ed67aefc9ad6414f66e57956a07ca571890d5b0d99f2f418e057322",
+      "status": "PASS",
+      "native_pages": [
+        [
+          1498,
+          1498
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        1500,
+        1500
+      ],
+      "elements": 52,
+      "actions": [
+        {
+          "name": "Start_green",
+          "frames": 154,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_green.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonCircle_OpenCard_blue",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonCircle_OpenCard_blue.fca",
+      "sha256": "55079bbb7be4499c0857eddd15f6d77561ca8e746bbf7fa1da08e0736ee50915",
+      "status": "PASS",
+      "native_pages": [
+        [
+          1464,
+          1464
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        1464,
+        1464
+      ],
+      "elements": 52,
+      "actions": [
+        {
+          "name": "Start_blue",
+          "frames": 154,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_blue.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonCircle_OpenCard_purple",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonCircle_OpenCard_purple.fca",
+      "sha256": "3a1603bd1dc1f397714a3bac8411525e1e4c5eb36870801349109e09566ef4c2",
+      "status": "PASS",
+      "native_pages": [
+        [
+          1496,
+          1496
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        1496,
+        1496
+      ],
+      "elements": 52,
+      "actions": [
+        {
+          "name": "Start_purple",
+          "frames": 154,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_purple.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonCircle_OpenCard_gold",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonCircle_OpenCard_gold.fca",
+      "sha256": "f66902e367024421935d979d657b1deb474bb38a21c3a349f7d46f47f1229ea3",
+      "status": "PASS",
+      "native_pages": [
+        [
+          1803,
+          1803
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        1804,
+        1804
+      ],
+      "elements": 120,
+      "actions": [
+        {
+          "name": "Start_gold",
+          "frames": 184,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_gold.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonDestiny_OpenCard",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonDestiny_OpenCard.fca",
+      "sha256": "85ecd0dc82a7c6d1e32ac1d27632f02d2c6bfde4187d04900d2148215d3943a0",
+      "status": "PASS",
+      "native_pages": [
+        [
+          2046,
+          2046
+        ],
+        [
+          1916,
+          1916
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        3968,
+        2048
+      ],
+      "elements": 124,
+      "actions": [
+        {
+          "name": "Start",
+          "frames": 299,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_purple",
+          "frames": 154,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_green",
+          "frames": 154,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop",
+          "frames": 299,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_green.mp3",
+        "summon_start_purple.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonDestiny_Light",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonDestiny_Light.fca",
+      "sha256": "688bb08ecec6f45009d5e7dda76a8ed487790eb4b01e01f3d19ae0aded6bb254",
+      "status": "PASS",
+      "native_pages": [
+        [
+          654,
+          654
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        656,
+        656
+      ],
+      "elements": 8,
+      "actions": [
+        {
+          "name": "Start_gold",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop_gold",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_gold_star",
+          "frames": 69,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop_gold_star",
+          "frames": 69,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": []
+    },
+    {
+      "name": "eff_UI_SummonDestiny_OpenCard_green",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonDestiny_OpenCard_green.fca",
+      "sha256": "cc4ae4db373dfae7ea31e541cf3f2f42add0c5dc0e3bf49956b58d4b1d25eee8",
+      "status": "PASS",
+      "native_pages": [
+        [
+          1498,
+          1498
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        1500,
+        1500
+      ],
+      "elements": 52,
+      "actions": [
+        {
+          "name": "Start_green",
+          "frames": 154,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_green.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonDestiny_OpenCard_purple",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonDestiny_OpenCard_purple.fca",
+      "sha256": "ba2735c2387fea0fa42757e295e3fc051c37a11ff79b581cd11d6d3f1a1d3c3c",
+      "status": "PASS",
+      "native_pages": [
+        [
+          1496,
+          1496
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        1496,
+        1496
+      ],
+      "elements": 52,
+      "actions": [
+        {
+          "name": "Start_purple",
+          "frames": 154,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_purple.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonTimely_OpenCard",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonTimely_OpenCard.fca",
+      "sha256": "bf4abcdc2701edf9927918dbb54ae38736c59e778cae3e840f16e0940804f6f2",
+      "status": "PASS",
+      "native_pages": [
+        [
+          2045,
+          2045
+        ],
+        [
+          1870,
+          1870
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        3920,
+        2048
+      ],
+      "elements": 243,
+      "actions": [
+        {
+          "name": "Start",
+          "frames": 599,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop",
+          "frames": 599,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_gold",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_blue",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_purple",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_green",
+          "frames": 164,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_TimeLimited_gold.mp3",
+        "summon_start_TimeLimited_nomral.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_SummonBeginner_OpenCard",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_SummonBeginner_OpenCard.fca",
+      "sha256": "a7e2fa504085840d9e227bac17cf19ca883ca2ed9faaf75e54cdfeea4826db72",
+      "status": "PASS",
+      "native_pages": [
+        [
+          2026,
+          2026
+        ],
+        [
+          1910,
+          1910
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        3940,
+        2028
+      ],
+      "elements": 243,
+      "actions": [
+        {
+          "name": "Start",
+          "frames": 599,
+          "fps": 24.0
+        },
+        {
+          "name": "Loop",
+          "frames": 599,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_gold",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_blue",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_purple",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_green",
+          "frames": 164,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_TimeLimited_gold.mp3",
+        "summon_start_TimeLimited_nomral.mp3"
+      ]
+    },
+    {
+      "name": "eff_UI_RiseStar_OpenCard",
+      "source": "Crystal Legend/recovered/downloads/aab_1.1.100312/patch/pfca/effect/eff_UI_RiseStar_OpenCard.fca",
+      "sha256": "9218f359c0a728bef142a6a2276dc50fdde4b70cfa6a1664f266ac106ee14bcc",
+      "status": "PASS",
+      "native_pages": [
+        [
+          2040,
+          2040
+        ],
+        [
+          1806,
+          1806
+        ]
+      ],
+      "merge_size_4096_shelf": [
+        3852,
+        2040
+      ],
+      "elements": 242,
+      "actions": [
+        {
+          "name": "Loop",
+          "frames": 599,
+          "fps": 24.0
+        },
+        {
+          "name": "Start",
+          "frames": 599,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_gold",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_blue",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_purple",
+          "frames": 164,
+          "fps": 24.0
+        },
+        {
+          "name": "Start_green",
+          "frames": 164,
+          "fps": 24.0
+        }
+      ],
+      "event_arguments": [
+        "summon_start_TimeLimited_gold.mp3",
+        "summon_start_TimeLimited_nomral.mp3"
+      ]
+    }
+  ],
+  "sounds": [
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_get_blue.mp3",
+      "sha256": "f6e1982ff356ecb80ec7a26823f54bc8e437e296ef727c6b072afb093aa58a5c",
+      "bytes": 30675
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_get_gold.mp3",
+      "sha256": "559c3d442744184d56d089046acf10557577ae1aa0def70fa697a5a96499ea14",
+      "bytes": 97548
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_get_purple.mp3",
+      "sha256": "b33afda21a7bc9953ab69d5120aea92939d2b0e7afd8e921f776e14607d7ab19",
+      "bytes": 39034
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_start_blue.mp3",
+      "sha256": "bea434e4040bb0344465217e6f18acb8251d6e215b27cc3566df61607202c926",
+      "bytes": 132239
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_start_gold.mp3",
+      "sha256": "944f9d4981f9166866af035fff2ff22408e0cdd262eec03d83ad9b90ca2039a7",
+      "bytes": 139762
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_start_green.mp3",
+      "sha256": "8dd1f80ed9a52bfee9d29661aee535ebe4b7cfd70f9129a717ba327b17610673",
+      "bytes": 112177
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_start_purple.mp3",
+      "sha256": "f93e55b102d61db6733cc06a5d8b4b642900b8696948236b6c124fffd8fd5f37",
+      "bytes": 112177
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_start_TimeLimited_gold.mp3",
+      "sha256": "f7ecf404fffae2f629d503ce3d2b784feb4d45c9eefb96ecc912da1a26267aff",
+      "bytes": 136671
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound/summon_start_TimeLimited_nomral.mp3",
+      "sha256": "1afb4451d0ce8b7d263515dc8991227a5cc1af77d2b0aff89ea9bb95e925e57f",
+      "bytes": 132492
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound_menu/summon_get_item.mp3",
+      "sha256": "cfe3d8499fb682161a021fa5c5d8abd0fac2535fde6f208823925194263852a9",
+      "bytes": 23987
+    },
+    {
+      "source": "Crystal Legend/recovered/assets/install_time_pack/remake/sound_menu/time_corridor_summon.mp3",
+      "sha256": "b9a999e705272182be78ada2c79dd3cf41f2321b3f406645ae9817a077e96548",
+      "bytes": 83945
+    }
+  ],
+  "audited_image_count": 128,
+  "audited_effect_count": 13,
+  "all_effect_audio_references_exist": true,
+  "runtime_summon_animation_sets_before": []
+}

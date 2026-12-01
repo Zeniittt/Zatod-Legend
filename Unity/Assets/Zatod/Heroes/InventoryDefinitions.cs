@@ -6,7 +6,7 @@ namespace Zatod.Heroes
     public enum InventoryTab { Items, Shards, Gears, Soulstones }
     public enum InventoryFilter { All, Common, Events, Precious, Cosmetic, Develop, Forged, Primal, Scroll }
     [Serializable] public sealed class StarRuleDefinition
-    { public int Stars, SummonStones, UpgradeStones; public long SummonGold, UpgradeGold; }
+    { public int Stars, SummonStones, UpgradeStones, ConvertStones; public long SummonGold, UpgradeGold; }
     [Serializable] public sealed class InventoryPlan
     {
         public string Command, HeroId, ItemInstanceId, TargetId, Signature;

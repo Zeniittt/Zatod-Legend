@@ -58,6 +58,6 @@ namespace Zatod.Editor
         }
         bool HeroDirty=>draftJson!=sourceJson;
         bool CampaignDirty=>JsonUtility.ToJson(campaignDraft)!=JsonUtility.ToJson(JsonUtility.FromJson<Zatod.Heroes.CampaignDefinition>(campaignSourceJson));
-        void UpdateDirtyState()=>hasUnsavedChanges=ProgressionDirty || HeroDirty || CampaignDirty || (worldDocuments?.Changed??false);
+        void UpdateDirtyState()=>hasUnsavedChanges=SummonDirty || ProgressionDirty || HeroDirty || CampaignDirty || (worldDocuments?.Changed??false);
     }
 }

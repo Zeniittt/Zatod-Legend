@@ -133,7 +133,7 @@ namespace Zatod.Presentation
             if(connection.Snapshot==null)
             {
                 initializedSelection=false;selectionAccount=null;selected.Clear();freePvpSelection.Clear();currentChapter=null;
-                inventoryView?.gameObject.SetActive(false);heroRoster?.gameObject.SetActive(false);heroDetail?.gameObject.SetActive(false);
+                summonView?.gameObject.SetActive(false);inventoryView?.gameObject.SetActive(false);heroRoster?.gameObject.SetActive(false);heroDetail?.gameObject.SetActive(false);
                 stagePreview.gameObject.SetActive(false);formation.gameObject.SetActive(false);screen="campaign";
             }
             if(equipmentWindow!=null && equipmentWindow.gameObject.activeSelf){if(connection.Snapshot==null || !connection.Connected)equipmentWindow.Hide();else equipmentWindow.Refresh(connection.Snapshot.Account);}
@@ -144,6 +144,7 @@ namespace Zatod.Presentation
                 if(!initializedSelection || selectionAccount!=connection.Snapshot.Account.CharacterId)
                 {selected.Clear();selected.AddRange(connection.Snapshot.Account.Formation.HeroInstanceIds);initializedSelection=true;selectionAccount=connection.Snapshot.Account.CharacterId;}
             }
+            if(summonView!=null && summonView.gameObject.activeSelf && connection.Snapshot!=null){summonView.Refresh(connection.Snapshot.Account);RefreshWorldChrome();return;}
             if(inventoryView!=null && inventoryView.gameObject.activeSelf && connection.Snapshot!=null){inventoryView.Refresh(connection.Snapshot.Account);RefreshWorldChrome();return;}
             if(heroRoster!=null && heroRoster.gameObject.activeSelf && connection.Snapshot!=null){heroRoster.Refresh(connection.Snapshot.Account);RefreshWorldChrome();return;}
             if(heroDetail!=null && heroDetail.gameObject.activeSelf && connection.Snapshot!=null){heroDetail.Refresh(connection.Snapshot.Account);RefreshWorldChrome();return;}
@@ -156,6 +157,8 @@ namespace Zatod.Presentation
         void Show(string mode)
         {
             if(mode=="heroes"){OpenHeroRoster();return;}
+            if(mode=="summon"){OpenSummon();return;}
+            summonView?.gameObject.SetActive(false);
             featureView?.gameObject.SetActive(false);ClearFloating();
             ClearBattleResult();inventoryView?.gameObject.SetActive(false);equipmentWindow?.Hide();
             battleScene?.Leave();
@@ -187,7 +190,7 @@ namespace Zatod.Presentation
         void OnMatch()
         {
             featureView?.gameObject.SetActive(false);
-            equipmentWindow?.Hide();inventoryView?.gameObject.SetActive(false);heroRoster.gameObject.SetActive(false);heroDetail.gameObject.SetActive(false);
+            summonView?.gameObject.SetActive(false);equipmentWindow?.Hide();inventoryView?.gameObject.SetActive(false);heroRoster.gameObject.SetActive(false);heroDetail.gameObject.SetActive(false);
             formation.gameObject.SetActive(false);stagePreview.gameObject.SetActive(false);
             replay=null;record=null;playing=false;ClearBattle();menu.gameObject.SetActive(false);battleScene.Enter();DrawBattle();
         }
@@ -200,7 +203,7 @@ namespace Zatod.Presentation
         void LoadReplay(ZatodReplay value)
         {
             featureView?.gameObject.SetActive(false);
-            equipmentWindow?.Hide();inventoryView?.gameObject.SetActive(false);heroRoster.gameObject.SetActive(false);heroDetail.gameObject.SetActive(false);
+            summonView?.gameObject.SetActive(false);equipmentWindow?.Hide();inventoryView?.gameObject.SetActive(false);heroRoster.gameObject.SetActive(false);heroDetail.gameObject.SetActive(false);
             formation.gameObject.SetActive(false);stagePreview.gameObject.SetActive(false);
             record=value;replay=new ZatodBattleSimulation(value.Initial);replayElapsed=0;SetReplayPlaying(true);ClearBattle();menu.gameObject.SetActive(false);battleScene.Enter();DrawBattle();
         }

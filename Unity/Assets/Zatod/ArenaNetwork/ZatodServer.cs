@@ -24,11 +24,12 @@ namespace Zatod.Networking
             sessions.Clear();archives.Clear();uploads.Clear();queue.Clear();queuedTeams.Clear();rooms.Clear();worldPlayers.Clear();
             if(serverWorldRoot!=null)Destroy(serverWorldRoot);
             catalog=HeroDataJson.LoadBundledCatalog();campaign=CampaignDataJson.LoadZatod(catalog);progression=ProgressionDataJson.LoadBundled();
+            summonCatalog=SummonDataJson.Load(catalog);
             archiveDirectory=Path.GetFullPath(replayDirectory);
             Directory.CreateDirectory(archiveDirectory);
             playerStore=new PlayerDatabaseStore(Path.Combine(playerDirectory,"datas.json"),
                 data=>JsonUtility.ToJson(data,true),json=>JsonUtility.FromJson<PlayerDatabase>(json),account=>
-                {catalog.Bind(account);new ItemInventory(account,catalog).Validate();new HeroFormation(account,catalog);new CampaignRun(campaign).Restore(account.MainCampaignProgress);});
+                {catalog.Bind(account);summonCatalog.Initialize(account);new ItemInventory(account,catalog).Validate();new HeroFormation(account,catalog);new CampaignRun(campaign).Restore(account.MainCampaignProgress);});
             Debug.Log("[ZatodServer] Player data: "+playerStore.FilePath+(playerStore.RecoveredBackup?" (backup recovered)":""));
             foreach(var path in Directory.GetFiles(archiveDirectory,"*.gz").Where(path=>path.EndsWith(".zatod.gz",StringComparison.Ordinal) || path.EndsWith(".crystal.gz",StringComparison.Ordinal)))
             {
@@ -110,7 +111,10 @@ namespace Zatod.Networking
             bool heroReceiptRetry=(request.Command=="equip" || request.Command=="craft" || request.Command=="skill_up" || request.Command=="quick_equip" || request.Command=="promote")
                 && Guid.TryParseExact(request.OperationId,"D",out var retryId)
                 && (session.Account.ItemOperations?.Any(r=>r.OperationId==retryId.ToString("D") && r.Command==request.Command)??false);
-            if(!heroReceiptRetry && (rooms.Any(r=>r.Left==id || r.Right==id) || queue.Contains(id)))throw new ArgumentException("Cancel PvP before changing mode or loadout.");
+            bool summonRetry=(request.Command=="summon_roll" || request.Command=="summon_buy" || request.Command=="summon_wish")
+                && Guid.TryParseExact(request.OperationId,"D",out var summonRetryId)
+                && (session.Account.NormalSummon?.Operations?.Any(r=>r.OperationId==summonRetryId.ToString("D") && r.Command==request.Command)??false);
+            if(!heroReceiptRetry && !summonRetry && (rooms.Any(r=>r.Left==id || r.Right==id) || queue.Contains(id)))throw new ArgumentException("Cancel PvP before changing mode or loadout.");
             switch(request.Command)
             {
                 case "campaign":
@@ -132,6 +136,8 @@ namespace Zatod.Networking
                 case "craft":session.Craft(request.A,request.OperationId,()=>SaveOwned(session));SendAccount(connection,session,false);break;
                 case "sell":case "quick_craft":case "use_exp":case "recruit":case "star_up":
                     session.ExecuteInventory(request.Command,request.A,request.Number,request.B,request.OperationId,()=>SaveOwned(session));SendAccount(connection,session,false);break;
+                case "summon_roll":case "summon_buy":case "summon_wish":
+                    session.SummonOperation(summonCatalog,request.Command,request.Number,request.Heroes,request.B,request.OperationId,()=>SaveOwned(session));SendSummonAccount(connection,session,request.OperationId);break;
                 case "skill_up":session.UpgradeSkill(request.A,request.B,request.ExpectedLevel,request.Number,request.ExpectedRevision,request.OperationId,()=>SaveOwned(session));SendAccount(connection,session,false);break;
                 case "quick_equip":session.QuickEquip(request.A,request.ExpectedRevision,request.OperationId,()=>SaveOwned(session));SendAccount(connection,session,false);break;
                 case "promote":session.PromoteHero(request.A,request.ExpectedRevision,request.OperationId,()=>SaveOwned(session));SendAccount(connection,session,false);break;
@@ -156,7 +162,11 @@ namespace Zatod.Networking
         void SendAccount(NetworkConnectionToClient connection,ZatodPlayerSession session,bool save=true)
         {
             if(save)SaveOwned(session);
-            Send(connection,"account",new ZatodAccountSnapshot{Username=playerStore.UsernameFor(session.Account.CharacterId),ServerTime=DateTimeOffset.UtcNow.ToUnixTimeSeconds(),Account=session.Account,LastCampaignReward=session.LastCampaignReward,Cleared=session.Run.Stars.Keys.ToList(),StageStars=session.Run.Stars.OrderBy(s=>s.Key,StringComparer.Ordinal).Select(s=>new ZatodStageStars{StageId=s.Key,Stars=s.Value}).ToList(),Replays=archives.Values.OrderByDescending(x=>x.Initial.BattleId).Take(100).Select(x=>x.Initial.BattleId).ToList(),FreePvpHeroIds=catalog.FreePvp.HeroIds.ToList(),FreePvpRosterKey=catalog.FreePvp.CompatibilityKey});
+            SendSummonAccount(connection,session,null);
+        }
+        void SendSummonAccount(NetworkConnectionToClient connection,ZatodPlayerSession session,string includeSummonOperation)
+        {
+            Send(connection,"account",new ZatodAccountSnapshot{Username=playerStore.UsernameFor(session.Account.CharacterId),ServerTime=DateTimeOffset.UtcNow.ToUnixTimeSeconds(),Account=session.Account.ClientSnapshot(includeSummonOperation),LastCampaignReward=session.LastCampaignReward,Cleared=session.Run.Stars.Keys.ToList(),StageStars=session.Run.Stars.OrderBy(s=>s.Key,StringComparer.Ordinal).Select(s=>new ZatodStageStars{StageId=s.Key,Stars=s.Value}).ToList(),Replays=archives.Values.OrderByDescending(x=>x.Initial.BattleId).Take(100).Select(x=>x.Initial.BattleId).ToList(),FreePvpHeroIds=catalog.FreePvp.HeroIds.ToList(),FreePvpRosterKey=catalog.FreePvp.CompatibilityKey});
         }
         void Archive(ZatodReplay replay)
         {

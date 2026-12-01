@@ -34,6 +34,8 @@ namespace Zatod.Networking
         Incoming download;
         HeroCatalog catalog;
         HeroCatalog clientCatalog;
+        SummonCatalog summonCatalog, clientSummonCatalog;
+        public SummonCatalog ClientSummonCatalog => clientSummonCatalog ??= SummonDataJson.Load(ClientCatalog);
         public HeroCatalog ClientCatalog=>clientCatalog??=HeroDataJson.LoadBundledCatalog();
         const string FreePvpMismatch="PvP roster differs from the server. Use matching builds.";
         public string FreePvpBlockReason=>Snapshot?.FreePvpHeroIds?.Count>0 &&
@@ -139,6 +141,9 @@ namespace Zatod.Networking
         {if(Snapshot!=null)SendItemOperation(new ZatodRequest{Command="quick_equip",A=heroId,ExpectedRevision=Snapshot.Account.Revision});}
         public void Promote(string heroId)
         {if(Snapshot!=null)SendItemOperation(new ZatodRequest{Command="promote",A=heroId,ExpectedRevision=Snapshot.Account.Revision});}
+        public void SummonRoll(int count) => SendItemOperation(new ZatodRequest { Command = "summon_roll", Number = count, B = ClientSummonCatalog.Key });
+        public void BuySummonTickets(int count) => SendItemOperation(new ZatodRequest { Command = "summon_buy", Number = count, B = ClientSummonCatalog.Key });
+        public void SaveSummonWishes(string[] heroes) => SendItemOperation(new ZatodRequest { Command = "summon_wish", Heroes = heroes, B = ClientSummonCatalog.Key });
         public void DevLevel(string heroId,int level)=>Request(new ZatodRequest{Command="level",A=heroId,Number=level});
         public void SaveFormation(IEnumerable<string> heroes)=>Request(new ZatodRequest{Command="formation",Heroes=heroes.ToArray()});
         public bool UltimatePending(int actorId)=>intents.Contains(actorId) || sentIntents.Contains(actorId) || Battle?.UltimateRequested(actorId)==true;
@@ -170,7 +175,7 @@ namespace Zatod.Networking
                 var bytes=Assemble(ref download,packet);if(bytes==null)return;
                 switch(packet.kind)
                 {
-                    case "account":accountReceivedAt=Time.realtimeSinceStartupAsDouble;Snapshot=ReplayArchive.DecodePayload<ZatodAccountSnapshot>(bytes);FinishLogin();if(pendingItemOperation!=null && Snapshot.Account.ItemOperations!=null && Snapshot.Account.ItemOperations.Any(o=>o.OperationId==PendingItemOperationId)){ItemOperationBusy=false;pendingItemOperation=null;}else if(pendingItemOperation!=null && !ItemOperationBusy)RetryItemOperation();SetStatus("Connected. Progress is saved on the server.");break;
+                    case "account":accountReceivedAt=Time.realtimeSinceStartupAsDouble;Snapshot=ReplayArchive.DecodePayload<ZatodAccountSnapshot>(bytes);FinishLogin();if(pendingItemOperation!=null && Snapshot.Account.ItemOperations!=null && (Snapshot.Account.ItemOperations.Any(o=>o.OperationId==PendingItemOperationId) || (Snapshot.Account.NormalSummon?.Operations?.Any(o=>o.OperationId==PendingItemOperationId)??false))){ItemOperationBusy=false;pendingItemOperation=null;}else if(pendingItemOperation!=null && !ItemOperationBusy)RetryItemOperation();SetStatus("Connected. Progress is saved on the server.");break;
                     case "start":FindingPvp=false;
                         var start=ReplayArchive.DecodePayload<ZatodStart>(bytes);ReleaseBattleAssets();
                         SetStatus("Preparing battle assets...");

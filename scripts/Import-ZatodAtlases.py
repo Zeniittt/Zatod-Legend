@@ -45,6 +45,8 @@ def inputs(resource):
 
 def export(project, path):
     resource = path.parent.name
+    if json.loads(path.read_text(encoding='utf-8')).get('NativeAuthoring'):
+        return import_new_resource(project,resource)
     manifest_path=project/'Assets/Zatod/Art/Imported'/resource/'bake-manifest.txt'
     if not manifest_path.is_file():
         manifest_path=ROOT/'Legacy Animation Bake/Imported'/resource/'bake-manifest.txt'
@@ -145,10 +147,72 @@ def export(project, path):
                 ComponentReplacements=manifest.get('ComponentReplacements',[]))
 
 
+
+def import_new_resource(project, resource):
+    """Author a new native atlas set without a legacy frame-bake dependency."""
+    files, source = inputs(resource)
+    animation = ChaReader(files['cha']).parse()
+    # resource_manager.lua selects cha_ui_scale=.78/1.5625 for eff_UI,
+    # versus cha_scale=.157/1.5625 for combat art; native atlas pixels are 2x.
+    translation_scale = (.78 / 1.5625) * 2 if resource.startswith('eff_UI') else animation['translation_scale_for_atlas_pixels']
+    assert encode_cha(animation) == files['cha']
+    names = sorted((n for n in files if n == 'plist' or re.fullmatch(r'\d+\.plist', n)), key=lambda n: 0 if n == 'plist' else int(n.split('.')[0]))
+    pages, records, sprites = [], {}, {}
+    for name in names:
+        index = 0 if name == 'plist' else int(name.split('.')[0])
+        image, _ = pvr_image(files['sheet.pvr' if index == 0 else f'sheet{index}.pvr'])
+        table = plistlib.loads(files[name])
+        decoded, _ = decode_atlas(table, image)
+        for key, record in table['frames'].items():
+            if key in records: raise ValueError('Duplicate native sprite: '+key)
+            records[key] = (len(pages), record)
+            sprites[key] = decoded[key]
+        pages.append(image)
+    offsets, x, y, row_h = [], 0, 0, 0
+    for page in pages:
+        if x+page.width > 4096: x=0;y+=row_h+4;row_h=0
+        offsets.append((x,y));x+=page.width+4;row_h=max(row_h,page.height)
+    width=(max(o[0]+p.width for o,p in zip(offsets,pages))+3)//4*4
+    height=(max(o[1]+p.height for o,p in zip(offsets,pages))+3)//4*4
+    if width>4096 or height>4096: raise ValueError('Native atlas exceeds4096: '+resource)
+    atlas=Image.new('RGBA',(width,height))
+    for offset,page in zip(offsets,pages): atlas.paste(page,offset)
+    elements=[];sizes={}
+    for e in animation['elements']:
+        page,record=records[e['sprite']+'.png']
+        px,py,w,h=map(int,re.findall(r'-?\d+',record['frame']))
+        sx,sy,tw,th=map(int,re.findall(r'-?\d+',record['sourceColorRect']))
+        sw,sh=map(int,re.findall(r'-?\d+',record['sourceSize']))
+        assert (w,h)==(tw,th)
+        elements.append(dict(Name=e['name'],X=px+offsets[page][0],Y=py+offsets[page][1],Width=w,Height=h,SourceWidth=sw,SourceHeight=sh,TrimX=sx,TrimY=sy,Rotated=bool(record['rotated'])))
+        sizes[e['id']]=SimpleNamespace(width=sw,height=sh,size=(sw,sh))
+    actions=[];clips=[];all_bounds=[]
+    for action in animation['actions']:
+        bounds=action_bounds(action,sizes,translation_scale);all_bounds.append(bounds)
+        frames=[];cues=[]
+        for n,frame in enumerate(action['frames']):
+            last={p[0]:i for i,p in enumerate(frame['elements'])}
+            poses=[dict(zip(['Element','Alpha','A','B','C','D','X','Y'],[p[0]-1,*p[1:]])) for i,p in enumerate(frame['elements']) if last[p[0]]==i]
+            events=[dict(Type=e['type'],Argument=e['argument'],Position=e['position'],Matrix=e['matrix'],Flags=e['flags']) for e in frame['events']]
+            frames.append(dict(Poses=poses,Events=events))
+            for e in frame['events']:
+                if str(e.get('argument','')).endswith('.mp3'): cues.append(dict(Time=n/action['fps'],Resource='Zatod/UI/Summon/Audio/'+Path(e['argument']).stem))
+        actions.append(dict(Name=action['name'],Fps=action['fps'],MinX=bounds[0],MinY=bounds[1],MaxX=bounds[2],MaxY=bounds[3],Frames=frames))
+        clips.append(dict(State=action['name'],FramesPerSecond=round(action['fps']),Loop=action['name']=='Loop',SourceDurationSeconds=len(frames)/action['fps'],SourceFrames=['native:'+str(i) for i in range(len(frames))],FrameTimes=[i/action['fps'] for i in range(len(frames))],AudioCues=cues))
+    base=next((a for a in actions if a['Name']=='Loop'),actions[0])
+    folder=project/'Assets/Zatod/Resources/Zatod'/resource;folder.mkdir(parents=True,exist_ok=True)
+    atlas.save(folder/'PartsAtlas.png')
+    (folder/'AtlasAnimation.txt').write_text(json.dumps(dict(Version=1,TextureResource='Zatod/'+resource+'/PartsAtlas',TranslationScale=translation_scale,PixelsPerUnit=100,CanvasScale=1,Elements=elements,Actions=actions),separators=(',',':')),encoding='utf-8')
+    (folder/'AnimationSet.txt').write_text(json.dumps(dict(NativeAuthoring=True,HeroId=resource,AtlasResource='Zatod/'+resource+'/AtlasAnimation',CanvasWidth=base['MaxX']-base['MinX'],CanvasHeight=base['MaxY']-base['MinY'],PixelsPerUnit=100,AnchorPixelX=-base['MinX'],AnchorPixelY=-base['MinY'],Clips=clips),indent=2),encoding='utf-8')
+    for image in pages+list(sprites.values())+[atlas]: image.close()
+    return dict(Resource=resource,Source=str(source.relative_to(ROOT)),NativePages=len(pages),AtlasSize=[width,height],Actions=len(actions),Frames=sum(len(a['Frames']) for a in actions),OldPixels=0,NewPixels=width*height)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--unity-project',type=Path,default=ROOT/'Unity')
     parser.add_argument('--only',nargs='+')
+    parser.add_argument('--new-resource',nargs='+',help='Author new native sets, without frame bakes')
     parser.add_argument('--report',type=Path,default=ROOT/'Artifacts/AtlasMigration/export.json')
     args=parser.parse_args();project=args.unity_project.resolve()
     paths=sorted((project/'Assets/Zatod/Resources/Zatod').rglob('AnimationSet.txt'))
@@ -157,6 +221,9 @@ def main():
         if wanted-{p.parent.name for p in paths}:
             raise ValueError('Unknown resources: '+str(wanted-{p.parent.name for p in paths}))
     rows=[]
+    if args.new_resource:
+        paths=[]
+        for resource in args.new_resource: rows.append(import_new_resource(project,resource))
     for p in paths:
         row=export(project,p);rows.append(row)
         if len(rows)%25==0:print('Exported',len(rows),'/',len(paths),p.parent.name,flush=True)

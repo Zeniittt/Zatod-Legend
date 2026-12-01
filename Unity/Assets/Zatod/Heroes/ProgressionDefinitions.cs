@@ -5,7 +5,7 @@ using System.Linq;
 namespace Zatod.Heroes
 {
     // Persisted values: append new currencies; never renumber existing entries.
-    public enum CurrencyType { Gold = 0 }
+    public enum CurrencyType { Gold = 0, Diamond = 1 }
     [Serializable] public sealed class PlayerLevelDefinition
     { public int Level, MaxHeroLevel, MaxStamina, StaminaReward; public long NextLevelExp; }
     [Serializable] public sealed class HeroLevelDefinition { public int Level; public long NextLevelExp; }
@@ -34,6 +34,23 @@ namespace Zatod.Heroes
             if(entries.Count>1)throw new ArgumentException("Duplicate gold balance.");
             var entry=entries.FirstOrDefault();if(entry==null){entry=new Currency{Type=CurrencyType.Gold,Id="gold"};a.Currencies.Add(entry);}
             if(entry.Amount<0)throw new ArgumentException("Gold cannot be negative.");return entry;
+        }
+        public static Currency Diamond(CharacterData a)
+        {
+            a.Currencies ??= new List<Currency>();
+            var rows = a.Currencies.Where(c => c.Type == CurrencyType.Diamond).ToArray();
+            if (rows.Length > 1) throw new ArgumentException("Duplicate diamond balance.");
+            var row = rows.FirstOrDefault();
+            if (row == null) { row = new Currency { Type = CurrencyType.Diamond, Id = "diamond" }; a.Currencies.Add(row); }
+            if (row.Amount < 0) throw new ArgumentException("Diamond cannot be negative.");
+            return row;
+        }
+        public static long GetDiamond(CharacterData a) => Diamond(a).Amount;
+        public static void AddDiamond(CharacterData a, long amount)
+        {
+            var row = Diamond(a); long next = checked(row.Amount + amount);
+            if (next < 0) throw new ArgumentException("Not enough diamonds.");
+            row.Amount = next;
         }
         public static long GetGold(CharacterData a)=>Gold(a).Amount;
         public static void AddGold(CharacterData a,long amount)

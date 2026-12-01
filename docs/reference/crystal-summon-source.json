@@ -1,0 +1,2594 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Saigon",
+  "scope": "Recovered client/config/protocol inspection; not live backend validation or Zatod implementation.",
+  "normal_constants": {
+    "New Player Period": 50,
+    "Timely Ticket Value": 200,
+    "Ticket Value": 200,
+    "RiseStar Ticket": 958,
+    "New Player Welfare": 7,
+    "New Player Protect": 800,
+    "RiseStar UP Prob": 0.6,
+    "Lucky Point Threshold": 80,
+    "RiseStar Extra Reward": 80,
+    "Wish List Prob": 0.35,
+    "Hero Welfare": 10,
+    "Timely Ticket": 20093,
+    "Beginner Extra Reward": 80,
+    "Wish List UnLock Times": 50,
+    "Beginner Duration Time": 168,
+    "New Player Max": 2,
+    "DestinyLockTimes": 200,
+    "Hero3 Weight Grow Start": 55,
+    "Beginner UP Prob": 0.6,
+    "Hero3 Weight Grow Range": 2400,
+    "New Player Min": 1,
+    "Use Ticket": 958
+  },
+  "destiny_constants": {
+    "Destiny Weight Grow Range": 2400,
+    "Destiny Weight Grow Start": 40,
+    "Use Ticket": 20058,
+    "Lucky Point Threshold": 60
+  },
+  "display_rates_percent": {
+    "hero_1_star": 19.98,
+    "hero_2_star": 4.39,
+    "hero_3_star_including_guarantee": 1.71,
+    "soulstone_1_star": 56.44,
+    "soulstone_2_star": 14.98,
+    "soulstone_3_star": 2.5
+  },
+  "normal_groups": {
+    "1": [
+      {
+        "Group ID": 1,
+        "Index": 1,
+        "Reward Type": "Hero",
+        "Reward ID": 1,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Coco",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 2,
+        "Reward Type": "Hero",
+        "Reward ID": 2,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "DR",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 3,
+        "Reward Type": "Hero",
+        "Reward ID": 3,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Lina",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 4,
+        "Reward Type": "Hero",
+        "Reward ID": 4,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Zeus",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 5,
+        "Reward Type": "Hero",
+        "Reward ID": 8,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "OK",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 6,
+        "Reward Type": "Hero",
+        "Reward ID": 10,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Sniper",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 7,
+        "Reward Type": "Hero",
+        "Reward ID": 15,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "TH",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 8,
+        "Reward Type": "Hero",
+        "Reward ID": 45,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Ench",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 9,
+        "Reward Type": "Hero",
+        "Reward ID": 49,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "BB",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 10,
+        "Reward Type": "Hero",
+        "Reward ID": 55,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "WD",
+        "InitialStars": 1
+      },
+      {
+        "Group ID": 1,
+        "Index": 11,
+        "Reward Type": "Hero",
+        "Reward ID": 10028,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Monk",
+        "InitialStars": 1
+      }
+    ],
+    "2": [
+      {
+        "Group ID": 2,
+        "Index": 1,
+        "Reward Type": "Hero",
+        "Reward ID": 6,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Lion",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 2,
+        "Reward Type": "Hero",
+        "Reward ID": 12,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "CM",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 3,
+        "Reward Type": "Hero",
+        "Reward ID": 13,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Naga",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 4,
+        "Reward Type": "Hero",
+        "Reward ID": 14,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "SG",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 5,
+        "Reward Type": "Hero",
+        "Reward ID": 18,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Pugna",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 6,
+        "Reward Type": "Hero",
+        "Reward ID": 19,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "SNK",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 7,
+        "Reward Type": "Hero",
+        "Reward ID": 22,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "SP",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 8,
+        "Reward Type": "Hero",
+        "Reward ID": 24,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "OM",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 9,
+        "Reward Type": "Hero",
+        "Reward ID": 25,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "SF",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 10,
+        "Reward Type": "Hero",
+        "Reward ID": 29,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Tiny",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 11,
+        "Reward Type": "Hero",
+        "Reward ID": 32,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "VS",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 12,
+        "Reward Type": "Hero",
+        "Reward ID": 33,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "POM",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 13,
+        "Reward Type": "Hero",
+        "Reward ID": 35,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Lich",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 14,
+        "Reward Type": "Hero",
+        "Reward ID": 38,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "THD",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 15,
+        "Reward Type": "Hero",
+        "Reward ID": 39,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "KOTL",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 16,
+        "Reward Type": "Hero",
+        "Reward ID": 41,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Troll",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 17,
+        "Reward Type": "Hero",
+        "Reward ID": 46,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "AM",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 18,
+        "Reward Type": "Hero",
+        "Reward ID": 50,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "CW",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 19,
+        "Reward Type": "Hero",
+        "Reward ID": 52,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Phoenix",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 20,
+        "Reward Type": "Hero",
+        "Reward ID": 68,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "LC",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 21,
+        "Reward Type": "Hero",
+        "Reward ID": 81,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "LYC",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 22,
+        "Reward Type": "Hero",
+        "Reward ID": 10011,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Tusk",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 23,
+        "Reward Type": "Hero",
+        "Reward ID": 10022,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "UD",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 24,
+        "Reward Type": "Hero",
+        "Reward ID": 10043,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Dancer",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 25,
+        "Reward Type": "Hero",
+        "Reward ID": 9,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/01/13 05:00:00",
+        "SourceHeroName": "TK",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 26,
+        "Reward Type": "Hero",
+        "Reward ID": 10009,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/01/13 05:00:00",
+        "SourceHeroName": "IO",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 27,
+        "Reward Type": "Hero",
+        "Reward ID": 10012,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2024/2/06 05:00:00",
+        "SourceHeroName": "NC",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 28,
+        "Reward Type": "Hero",
+        "Reward ID": 60,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/2/4 05:00:00",
+        "SourceHeroName": "TP",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 29,
+        "Reward Type": "Hero",
+        "Reward ID": 57,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/7/1 05:00:00",
+        "SourceHeroName": "TS",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 30,
+        "Reward Type": "Hero",
+        "Reward ID": 76,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/6/30 05:00:00",
+        "SourceHeroName": "SS",
+        "InitialStars": 2
+      },
+      {
+        "Group ID": 2,
+        "Index": 31,
+        "Reward Type": "Hero",
+        "Reward ID": 91,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/6/30 05:00:00",
+        "SourceHeroName": "Bane",
+        "InitialStars": 2
+      }
+    ],
+    "3": [
+      {
+        "Group ID": 3,
+        "Index": 1,
+        "Reward Type": "Hero",
+        "Reward ID": 5,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Razor",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 2,
+        "Reward Type": "Hero",
+        "Reward ID": 7,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "QOP",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 3,
+        "Reward Type": "Hero",
+        "Reward ID": 11,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "WR",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 4,
+        "Reward Type": "Hero",
+        "Reward ID": 16,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Med",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 5,
+        "Reward Type": "Hero",
+        "Reward ID": 17,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Bone",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 6,
+        "Reward Type": "Hero",
+        "Reward ID": 21,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "OD",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 7,
+        "Reward Type": "Hero",
+        "Reward ID": 23,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Ursa",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 8,
+        "Reward Type": "Hero",
+        "Reward ID": 26,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Sil",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 9,
+        "Reward Type": "Hero",
+        "Reward ID": 27,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "JUGG",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 10,
+        "Reward Type": "Hero",
+        "Reward ID": 28,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Axe",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 11,
+        "Reward Type": "Hero",
+        "Reward ID": 30,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "ES",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 12,
+        "Reward Type": "Hero",
+        "Reward ID": 31,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Luna",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 13,
+        "Reward Type": "Hero",
+        "Reward ID": 37,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Viper",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 14,
+        "Reward Type": "Hero",
+        "Reward ID": 40,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "DP",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 15,
+        "Reward Type": "Hero",
+        "Reward ID": 42,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "LOA",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 16,
+        "Reward Type": "Hero",
+        "Reward ID": 43,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "WL",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 17,
+        "Reward Type": "Hero",
+        "Reward ID": 54,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Lancer",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 18,
+        "Reward Type": "Hero",
+        "Reward ID": 61,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "PA",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 19,
+        "Reward Type": "Hero",
+        "Reward ID": 65,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "DOOM",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 20,
+        "Reward Type": "Hero",
+        "Reward ID": 73,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Pudge",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 21,
+        "Reward Type": "Hero",
+        "Reward ID": 95,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Nana",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 22,
+        "Reward Type": "Hero",
+        "Reward ID": 10014,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "CG",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 23,
+        "Reward Type": "Hero",
+        "Reward ID": 10049,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "BR",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 24,
+        "Reward Type": "Hero",
+        "Reward ID": 10076,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "TitanDruid",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 25,
+        "Reward Type": "Hero",
+        "Reward ID": 10110,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "TitanMars",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 26,
+        "Reward Type": "Hero",
+        "Reward ID": 44,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2023/09/04 05:00:00",
+        "SourceHeroName": "Panda",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 27,
+        "Reward Type": "Hero",
+        "Reward ID": 47,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2023/09/25 05:00:00",
+        "SourceHeroName": "TB",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 28,
+        "Reward Type": "Hero",
+        "Reward ID": 75,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/02/03 05:00:00",
+        "SourceHeroName": "SM",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 29,
+        "Reward Type": "Hero",
+        "Reward ID": 51,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/02/24 05:00:00",
+        "SourceHeroName": "TA",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 30,
+        "Reward Type": "Hero",
+        "Reward ID": 66,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2024/2/5 05:00:00",
+        "SourceHeroName": "Sven",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 31,
+        "Reward Type": "Hero",
+        "Reward ID": 72,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/01/13 05:00:00",
+        "SourceHeroName": "Puck",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 32,
+        "Reward Type": "Hero",
+        "Reward ID": 80,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/01/13 05:00:00",
+        "SourceHeroName": "Fur",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 33,
+        "Reward Type": "Hero",
+        "Reward ID": 20,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/03/17 05:00:00",
+        "SourceHeroName": "NEC",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 34,
+        "Reward Type": "Hero",
+        "Reward ID": 34,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/04/07 05:00:00",
+        "SourceHeroName": "Huskar",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 35,
+        "Reward Type": "Hero",
+        "Reward ID": 58,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/04/28 05:00:00",
+        "SourceHeroName": "EM",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 36,
+        "Reward Type": "Hero",
+        "Reward ID": 67,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/05/19 05:00:00",
+        "SourceHeroName": "DK",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 37,
+        "Reward Type": "Hero",
+        "Reward ID": 77,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/06/09 05:00:00",
+        "SourceHeroName": "FV",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 38,
+        "Reward Type": "Hero",
+        "Reward ID": 62,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/06/30 05:00:00",
+        "SourceHeroName": "AA",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 39,
+        "Reward Type": "Hero",
+        "Reward ID": 56,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/07/21 05:00:00",
+        "SourceHeroName": "SB",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 40,
+        "Reward Type": "Hero",
+        "Reward ID": 86,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/08/11 05:00:00",
+        "SourceHeroName": "NS",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 41,
+        "Reward Type": "Hero",
+        "Reward ID": 63,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/09/01 05:00:00",
+        "SourceHeroName": "SPE",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 3,
+        "Index": 42,
+        "Reward Type": "Hero",
+        "Reward ID": 10023,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2025/09/22 05:00:00",
+        "SourceHeroName": "SA",
+        "InitialStars": 3
+      }
+    ],
+    "4": [
+      {
+        "Group ID": 4,
+        "Index": 1,
+        "Reward Type": "Item",
+        "Reward ID": 124,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 2,
+        "Reward Type": "Item",
+        "Reward ID": 125,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 3,
+        "Reward Type": "Item",
+        "Reward ID": 126,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 4,
+        "Reward Type": "Item",
+        "Reward ID": 127,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 5,
+        "Reward Type": "Item",
+        "Reward ID": 131,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 6,
+        "Reward Type": "Item",
+        "Reward ID": 133,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 7,
+        "Reward Type": "Item",
+        "Reward ID": 138,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 8,
+        "Reward Type": "Item",
+        "Reward ID": 157,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 9,
+        "Reward Type": "Item",
+        "Reward ID": 437,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 10,
+        "Reward Type": "Item",
+        "Reward ID": 507,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 4,
+        "Index": 11,
+        "Reward Type": "Item",
+        "Reward ID": 1553,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      }
+    ],
+    "5": [
+      {
+        "Group ID": 5,
+        "Index": 1,
+        "Reward Type": "Item",
+        "Reward ID": 129,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 2,
+        "Reward Type": "Item",
+        "Reward ID": 135,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 3,
+        "Reward Type": "Item",
+        "Reward ID": 136,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 4,
+        "Reward Type": "Item",
+        "Reward ID": 137,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 5,
+        "Reward Type": "Item",
+        "Reward ID": 141,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 6,
+        "Reward Type": "Item",
+        "Reward ID": 142,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 7,
+        "Reward Type": "Item",
+        "Reward ID": 145,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 8,
+        "Reward Type": "Item",
+        "Reward ID": 147,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 9,
+        "Reward Type": "Item",
+        "Reward ID": 148,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 10,
+        "Reward Type": "Item",
+        "Reward ID": 152,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 11,
+        "Reward Type": "Item",
+        "Reward ID": 155,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 12,
+        "Reward Type": "Item",
+        "Reward ID": 375,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 13,
+        "Reward Type": "Item",
+        "Reward ID": 377,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 14,
+        "Reward Type": "Item",
+        "Reward ID": 380,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 15,
+        "Reward Type": "Item",
+        "Reward ID": 381,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 16,
+        "Reward Type": "Item",
+        "Reward ID": 383,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 17,
+        "Reward Type": "Item",
+        "Reward ID": 387,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 18,
+        "Reward Type": "Item",
+        "Reward ID": 438,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 19,
+        "Reward Type": "Item",
+        "Reward ID": 466,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 20,
+        "Reward Type": "Item",
+        "Reward ID": 629,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 21,
+        "Reward Type": "Item",
+        "Reward ID": 782,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 22,
+        "Reward Type": "Item",
+        "Reward ID": 1143,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 23,
+        "Reward Type": "Item",
+        "Reward ID": 1397,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 24,
+        "Reward Type": "Item",
+        "Reward ID": 2039,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 25,
+        "Reward Type": "Item",
+        "Reward ID": 132,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/01/13 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 26,
+        "Reward Type": "Item",
+        "Reward ID": 1154,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/01/13 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 27,
+        "Reward Type": "Item",
+        "Reward ID": 1219,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2024/2/06 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 28,
+        "Reward Type": "Item",
+        "Reward ID": 602,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/2/4 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 29,
+        "Reward Type": "Item",
+        "Reward ID": 524,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/7/1 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 30,
+        "Reward Type": "Item",
+        "Reward ID": 711,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/6/30 05:00:00"
+      },
+      {
+        "Group ID": 5,
+        "Index": 31,
+        "Reward Type": "Item",
+        "Reward ID": 1032,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/6/30 05:00:00"
+      }
+    ],
+    "6": [
+      {
+        "Group ID": 6,
+        "Index": 1,
+        "Reward Type": "Item",
+        "Reward ID": 128,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 2,
+        "Reward Type": "Item",
+        "Reward ID": 130,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 3,
+        "Reward Type": "Item",
+        "Reward ID": 134,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 4,
+        "Reward Type": "Item",
+        "Reward ID": 139,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 5,
+        "Reward Type": "Item",
+        "Reward ID": 140,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 6,
+        "Reward Type": "Item",
+        "Reward ID": 144,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 7,
+        "Reward Type": "Item",
+        "Reward ID": 146,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 8,
+        "Reward Type": "Item",
+        "Reward ID": 149,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 9,
+        "Reward Type": "Item",
+        "Reward ID": 150,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 10,
+        "Reward Type": "Item",
+        "Reward ID": 151,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 11,
+        "Reward Type": "Item",
+        "Reward ID": 153,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 12,
+        "Reward Type": "Item",
+        "Reward ID": 154,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 13,
+        "Reward Type": "Item",
+        "Reward ID": 379,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 14,
+        "Reward Type": "Item",
+        "Reward ID": 382,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 15,
+        "Reward Type": "Item",
+        "Reward ID": 385,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 16,
+        "Reward Type": "Item",
+        "Reward ID": 386,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 17,
+        "Reward Type": "Item",
+        "Reward ID": 470,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 18,
+        "Reward Type": "Item",
+        "Reward ID": 603,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 19,
+        "Reward Type": "Item",
+        "Reward ID": 620,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 20,
+        "Reward Type": "Item",
+        "Reward ID": 694,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 21,
+        "Reward Type": "Item",
+        "Reward ID": 985,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 22,
+        "Reward Type": "Item",
+        "Reward ID": 1250,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 23,
+        "Reward Type": "Item",
+        "Reward ID": 2193,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 24,
+        "Reward Type": "Item",
+        "Reward ID": 2711,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 25,
+        "Reward Type": "Item",
+        "Reward ID": 3990,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2022/09/06 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 26,
+        "Reward Type": "Item",
+        "Reward ID": 156,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2023/09/04 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 27,
+        "Reward Type": "Item",
+        "Reward ID": 388,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2023/09/25 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 28,
+        "Reward Type": "Item",
+        "Reward ID": 710,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/2/03 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 29,
+        "Reward Type": "Item",
+        "Reward ID": 439,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/2/24 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 30,
+        "Reward Type": "Item",
+        "Reward ID": 621,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2024/2/5 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 31,
+        "Reward Type": "Item",
+        "Reward ID": 693,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/01/13 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 32,
+        "Reward Type": "Item",
+        "Reward ID": 767,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/01/13 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 33,
+        "Reward Type": "Item",
+        "Reward ID": 143,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/03/17 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 34,
+        "Reward Type": "Item",
+        "Reward ID": 376,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/04/07 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 35,
+        "Reward Type": "Item",
+        "Reward ID": 525,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/04/28 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 36,
+        "Reward Type": "Item",
+        "Reward ID": 622,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/05/19 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 37,
+        "Reward Type": "Item",
+        "Reward ID": 740,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/06/09 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 38,
+        "Reward Type": "Item",
+        "Reward ID": 618,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/06/30 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 39,
+        "Reward Type": "Item",
+        "Reward ID": 508,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/07/21 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 40,
+        "Reward Type": "Item",
+        "Reward ID": 920,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/08/11 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 41,
+        "Reward Type": "Item",
+        "Reward ID": 919,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/09/01 05:00:00"
+      },
+      {
+        "Group ID": 6,
+        "Index": 42,
+        "Reward Type": "Item",
+        "Reward ID": 1376,
+        "Amount Type": "Range",
+        "Fixed Amount": 0,
+        "Sub Amount 1": 1,
+        "Sub Amount 2": 3,
+        "Online Time": "2025/09/22 05:00:00"
+      }
+    ],
+    "7": [
+      {
+        "Group ID": 7,
+        "Index": 1,
+        "Reward Type": "Hero",
+        "Reward ID": 5,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Razor",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 7,
+        "Index": 2,
+        "Reward Type": "Hero",
+        "Reward ID": 23,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "Ursa",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 7,
+        "Index": 3,
+        "Reward Type": "Hero",
+        "Reward ID": 11,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "WR",
+        "InitialStars": 3
+      },
+      {
+        "Group ID": 7,
+        "Index": 4,
+        "Reward Type": "Hero",
+        "Reward ID": 43,
+        "Amount Type": "Fixed",
+        "Fixed Amount": 1,
+        "Sub Amount 1": 0,
+        "Sub Amount 2": 0,
+        "Online Time": "2022/09/06 05:00:00",
+        "SourceHeroName": "WL",
+        "InitialStars": 3
+      }
+    ]
+  },
+  "hero_star_rules": [
+    {
+      "Stars": 1,
+      "Upgrade Fragments": 0,
+      "Upgrade Price": 0,
+      "Summon Fragments": 10,
+      "Summon Price": 1000,
+      "Convert Fragments": 10
+    },
+    {
+      "Stars": 2,
+      "Upgrade Fragments": 30,
+      "Upgrade Price": 35000,
+      "Summon Fragments": 30,
+      "Summon Price": 50000,
+      "Convert Fragments": 30
+    },
+    {
+      "Stars": 3,
+      "Upgrade Fragments": 80,
+      "Upgrade Price": 120000,
+      "Summon Fragments": 80,
+      "Summon Price": 200000,
+      "Convert Fragments": 80
+    },
+    {
+      "Stars": 4,
+      "Upgrade Fragments": 200,
+      "Upgrade Price": 300000,
+      "Summon Fragments": 80,
+      "Summon Price": 600000,
+      "Convert Fragments": 80
+    },
+    {
+      "Stars": 5,
+      "Upgrade Fragments": 360,
+      "Upgrade Price": 800000,
+      "Summon Fragments": 80,
+      "Summon Price": 1500000,
+      "Convert Fragments": 80
+    }
+  ],
+  "destiny_display_groups": [
+    {
+      "ID": 1,
+      "Weight": 800,
+      "Reward Group ID": 1,
+      "Show Item": 0,
+      "Show chance": 0.02427
+    },
+    {
+      "ID": 2,
+      "Weight": 12500,
+      "Reward Group ID": 2,
+      "Show Item": 20048,
+      "Show chance": 0.11088
+    },
+    {
+      "ID": 3,
+      "Weight": 22500,
+      "Reward Group ID": 3,
+      "Show Item": 20062,
+      "Show chance": 0.19958
+    },
+    {
+      "ID": 4,
+      "Weight": 20000,
+      "Reward Group ID": 4,
+      "Show Item": 20063,
+      "Show chance": 0.17741
+    },
+    {
+      "ID": 5,
+      "Weight": 10000,
+      "Reward Group ID": 5,
+      "Show Item": 20064,
+      "Show chance": 0.0887
+    },
+    {
+      "ID": 6,
+      "Weight": 30000,
+      "Reward Group ID": 7,
+      "Show Item": 20036,
+      "Show chance": 0.26611
+    },
+    {
+      "ID": 7,
+      "Weight": 15000,
+      "Reward Group ID": 6,
+      "Show Item": 374,
+      "Show chance": 0.13305
+    }
+  ],
+  "beginner_roster": [
+    {
+      "Index": 1,
+      "Hero ID": 44,
+      "Online Time": "2024/4/1 05:00:00"
+    },
+    {
+      "Index": 2,
+      "Hero ID": 47,
+      "Online Time": "2024/4/1 05:00:00"
+    },
+    {
+      "Index": 3,
+      "Hero ID": 66,
+      "Online Time": "2024/4/1 05:00:00"
+    },
+    {
+      "Index": 4,
+      "Hero ID": 80,
+      "Online Time": "2024/4/1 05:00:00"
+    },
+    {
+      "Index": 5,
+      "Hero ID": 75,
+      "Online Time": "2025/2/24 05:00:00"
+    },
+    {
+      "Index": 6,
+      "Hero ID": 72,
+      "Online Time": "2025/2/24 05:00:00"
+    },
+    {
+      "Index": 7,
+      "Hero ID": 51,
+      "Online Time": "2025/3/17 05:00:00"
+    },
+    {
+      "Index": 8,
+      "Hero ID": 20,
+      "Online Time": "2025/3/17 05:00:00"
+    },
+    {
+      "Index": 9,
+      "Hero ID": 34,
+      "Online Time": "2025/4/7 05:00:00"
+    },
+    {
+      "Index": 10,
+      "Hero ID": 58,
+      "Online Time": "2025/4/28 05:00:00"
+    },
+    {
+      "Index": 11,
+      "Hero ID": 67,
+      "Online Time": "2025/5/19 05:00:00"
+    },
+    {
+      "Index": 12,
+      "Hero ID": 77,
+      "Online Time": "2025/6/9 05:00:00"
+    },
+    {
+      "Index": 13,
+      "Hero ID": 62,
+      "Online Time": "2025/6/30 05:00:00"
+    },
+    {
+      "Index": 14,
+      "Hero ID": 56,
+      "Online Time": "2025/7/21 05:00:00"
+    },
+    {
+      "Index": 15,
+      "Hero ID": 86,
+      "Online Time": "2025/8/11 05:00:00"
+    },
+    {
+      "Index": 16,
+      "Hero ID": 63,
+      "Online Time": "2025/9/1 05:00:00"
+    },
+    {
+      "Index": 17,
+      "Hero ID": 10023,
+      "Online Time": "2025/9/22 05:00:00"
+    }
+  ],
+  "rise_star_roster": [
+    {
+      "Index": 1,
+      "Hero ID": 47,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 2,
+      "Hero ID": 17,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 3,
+      "Hero ID": 61,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 4,
+      "Hero ID": 58,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 5,
+      "Hero ID": 42,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 6,
+      "Hero ID": 37,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 7,
+      "Hero ID": 31,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 8,
+      "Hero ID": 30,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 9,
+      "Hero ID": 10110,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 10,
+      "Hero ID": 10076,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 11,
+      "Hero ID": 75,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 12,
+      "Hero ID": 72,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 13,
+      "Hero ID": 54,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 14,
+      "Hero ID": 11,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 15,
+      "Hero ID": 7,
+      "Online Time": "2024/6/25 05:00:00"
+    },
+    {
+      "Index": 16,
+      "Hero ID": 26,
+      "Online Time": "2024/6/25 05:00:00"
+    }
+  ],
+  "items": [
+    {
+      "Item_ID": 218,
+      "Name": "经验药膏",
+      "Description": "吃了它可以获得300点英雄经验值。",
+      "Exp": 300,
+      "How To Get": {
+        "1": "英雄试炼获取"
+      },
+      "Icon": "UI/DOTA-ITEM/502.jpg"
+    },
+    {
+      "Item_ID": 440,
+      "Name": "经验汉堡",
+      "Description": "吃了它可以获得7500点英雄经验值。",
+      "Exp": 7500,
+      "How To Get": {
+        "1": "完成任务获取"
+      },
+      "Icon": "UI/DOTA-ITEM/440.jpg"
+    },
+    {
+      "Item_ID": 958,
+      "Name": "召唤券",
+      "Description": "蕴含神秘力量的卡券，能够与英雄的灵魂共鸣，呼唤他们前来应召。",
+      "Exp": 0,
+      "How To Get": {
+        "1": "完成任务获取",
+        "2": "商城礼包获取"
+      },
+      "Icon": "UI/DOTA-ITEM/958.jpg"
+    },
+    {
+      "Item_ID": 20058,
+      "Name": "命定券",
+      "Description": "蕴含神秘力量的卡券，能够确定命运的轨迹。",
+      "Exp": 0,
+      "How To Get": {
+        "1": "完成任务获取",
+        "2": "商城礼包获取"
+      },
+      "Icon": "UI/DOTA-ITEM/20058.jpg"
+    },
+    {
+      "Item_ID": 20093,
+      "Name": "时间沙漏",
+      "Description": "盛满时之沙，可以在限定召唤中使用。",
+      "Exp": 0,
+      "How To Get": {},
+      "Icon": "UI/DOTA-ITEM/20093.jpg"
+    }
+  ],
+  "decoded_client_rules": {
+    "normal": {
+      "source": "ui_new/modules/summon/summonRuleTips.lua",
+      "line": 136,
+      "text_zh": "每80次召唤，玩家必定获得3星英雄，召唤到3星英雄时，保底次数将重置至80次。每10次召唤必得英雄。\n\n玩家前10次召唤中，必得电魂、术士、风行、拍拍熊四名3星英雄之一。\n\n若玩家在召唤中获得已拥有的英雄，将自动转化为同英雄灵魂石用以英雄升星，重复的3星英雄转化为80个对应灵魂石，2星英雄转化为30个对应灵魂石，1星英雄转化为10个对应灵魂石。\n\n玩家召唤满50次后，可以开启许愿单。在许愿单中，玩家选择自己心仪的三星英雄后，所选择的心仪英雄在召唤到3星英雄时出现概率提升35%（若选择2个则各占3星英雄概率的35%，共70%），召唤3星英雄的总概率不变。\n\n每周首次召唤出许愿单中的3星英雄后，对应英雄的概率提升效果失效，下周一5点刷新。\n"
+    },
+    "destiny": {
+      "source": "ui_new/modules/summon/summonDestinyRule.lua",
+      "line": 126,
+      "text_zh": "\n在英雄召唤或限时召唤中累积进行200次召唤后，可以开启命定召唤。\n\n在命定召唤中，玩家可以指定任意本周热点英雄为命定，并使用命定券进行召唤，召唤可获得该英雄和其他道具。\n\n选择初始3星英雄作为命定时，抽出时获得1张该英雄整卡；选择初始2星英雄作为命定时，抽出时获得3张该英雄整卡；选择初始1星英雄作为命定时，抽出时获得9张该英雄整卡。重复获得英雄时会根据英雄初始星级转换为灵魂石，转换比例同英雄召唤。\n\n每60次召唤，至少获得1次命定英雄，命定英雄生效次数不限。\n\n每周一5点刷新本周热点英雄，所有英雄将在6周内完成热点轮替。\n"
+    },
+    "timely": {
+      "source": "ui_new/modules/summon/summonTimelyRule.lua",
+      "line": 126,
+      "text_zh": "限时召唤不定期开启，可使用时间沙漏在其中召唤当期新英雄。限时召唤中的其余内容和概率均与英雄召唤保持一致。\n\n在限时召唤中，每进行80次召唤，将至少获得一名初始3星英雄，且有50%的概率为当期新英雄。\n\n若在获取初始3星英雄时不为当期新英雄，则下一次获取初始3星英雄时必为当期新英雄。\n\n在每一期限时召唤中，首次累积召唤满80次时，可以额外获得1张当期英雄整卡，若在此前已经获得该英雄，则将转换为该英雄灵魂石*80，额外奖励的累计进度将随限时召唤更迭而清空。\n\n限时召唤结束后，当期英雄将在下一版本中加入英雄召唤和命定召唤。\n在任意限时召唤卡池中，未召唤出初始三星英雄和未召唤出当期初始三星英雄的次数将一直累计，不会随限时召唤卡池的更换而清空。\n"
+    },
+    "beginner": {
+      "source": "ui_new/modules/summon/summonNewbieRule.lua",
+      "line": 126,
+      "text_zh": "自创建角色起7日内，将开启新手召唤助力队长获得往期限时英雄。\n在新手召唤中，队长可以指定一位往期的限时英雄进行概率提升，并使用时间沙漏进行召唤。新手召唤中其余内容和概率均与英雄召唤保持一致。\n\n每进行80次召唤，将至少获得一名初始3星英雄，且有50%的概率为指定英雄。若在获取初始3星英雄时不为指定英雄，则下一次获取初始3星英雄时必为指定英雄。\n\n在新手召唤中，首次累积召唤满80次时，可以额外获得1张指定英雄整卡，若在此前已经获得该英雄，则将转换为该英雄灵魂石*80。\n\n新手卡池的指定名录将包括除当期及上期以外的所有限时召唤英雄，并随版本更新加入新英雄。\n新手召唤中未召唤出初始三星英雄和未召唤出指定英雄的次数将独立累计，不会计入限时召唤中。\n"
+    },
+    "rise_star": {
+      "source": "ui_new/modules/summon/riseStar/summonRiseStarConfirmWin.lua",
+      "line": 5,
+      "text_zh": "当队长达到70级时，将开启星辉限时召唤，助力队长获得三星英雄。\n在星辉限时召唤中，队长可以指定一名三星英雄进行概率提升，并使用召唤券进行召唤。星辉限时召唤中其余内容和概率均与英雄召唤保持一致。\n\n每进行80次召唤，将至少获得一名初始3星英雄，且有50%的概率为指定英雄。若在获取初始3星英雄时不为指定英雄，则下一次获取初始3星英雄时必为指定英雄。\n\n在星辉限时召唤中，首次累积召唤满80次时，可以额外获得1张指定英雄整卡，若在此前已经获得该英雄，则将转换为该英雄灵魂石*80。\n\n星辉限时召唤中未召唤出初始三星英雄和未召唤出指定英雄的次数将独立累计，不会计入其他召唤功能中。\n"
+    }
+  },
+  "zatod_roster_comparison": {
+    "definition_count": 66,
+    "source_normal_pool_count": 84,
+    "present_count": 65,
+    "missing": [
+      {
+        "id": 54,
+        "name": "Lancer"
+      },
+      {
+        "id": 56,
+        "name": "SB"
+      },
+      {
+        "id": 57,
+        "name": "TS"
+      },
+      {
+        "id": 58,
+        "name": "EM"
+      },
+      {
+        "id": 60,
+        "name": "TP"
+      },
+      {
+        "id": 62,
+        "name": "AA"
+      },
+      {
+        "id": 63,
+        "name": "SPE"
+      },
+      {
+        "id": 66,
+        "name": "Sven"
+      },
+      {
+        "id": 67,
+        "name": "DK"
+      },
+      {
+        "id": 72,
+        "name": "Puck"
+      },
+      {
+        "id": 75,
+        "name": "SM"
+      },
+      {
+        "id": 76,
+        "name": "SS"
+      },
+      {
+        "id": 77,
+        "name": "FV"
+      },
+      {
+        "id": 80,
+        "name": "Fur"
+      },
+      {
+        "id": 86,
+        "name": "NS"
+      },
+      {
+        "id": 91,
+        "name": "Bane"
+      },
+      {
+        "id": 10009,
+        "name": "IO"
+      },
+      {
+        "id": 10012,
+        "name": "NC"
+      },
+      {
+        "id": 10023,
+        "name": "SA"
+      }
+    ]
+  },
+  "unresolved": [
+    "Beginner/RiseStar rule text says 50%; constants say 60%. Backend choice unknown.",
+    "Destiny unlock rule text names normal/timely; scene also includes beginner count.",
+    "Displayed normal 3-star rate includes guarantee; do not use as raw independent roll probability.",
+    "Weight-growth constants do not establish server pity algorithm, random selection, persistence or reset semantics."
+  ],
+  "source_sha256": {
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/SummonCircleConfig.lua": "0cff15b72a513674b46c4ffa6dc52ba9fbaa5095a6a0b9ec373700f21bd3f1b5",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/SummonCircleGroup.lua": "a78eb34ab99bf9ba3de5e71223fc0e9c87b2f1ae65a4cad5983a5f7344b4bc19",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/SummonDestinyConfig.lua": "dd75edbabfdb16bd5798a3a244f63ac552234cf76de71affcaf013305fdad212",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/SummonDestiny.lua": "8236d53c878c6222370a8cbd05af01c9b033c36bde56ef90916f7982394bcb67",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/SummonDestinyGroup.lua": "445a3cc1f3a3bce16034790cd0e84363c9161ce92e348c9ed80934fc622a8b13",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/SummonBeginner.lua": "d7cdc4e4d8b895dfd6ee0bada15bddeea19088e1d7bdec7896a1189322df3cb3",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/SummonRiseStar.lua": "9fb569b45fcf53b8b913a188bc8cb1b7da692af7cd41977c2b143e407604768a",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/HeroStars.lua": "041a416d0c12270fa68346fdfd7f3364cf93b2fcc248f6d445ea20e9a4082add",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/HotHero.lua": "ba6d6f3c686dfb72f65d77cfbab9982d7f9ccf73a67ea83ab47d8ce8725241a0",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/Unit.lua": "557dbac7ba49f32c6fec6e49c23b002976a3be8b6606372ce666eb660a5e4973",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/equip.lua": "109d33183267a62bfbdf296c1785b194100942ca89ad3b6ebe5152c7aaabe9da",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/fragment.lua": "922e1e851579e5473ae2a545e1a292823d07a4e68bc46993abe3a63d71672746",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/TavernType.lua": "a3e95a85f3a85b74a0f8896bd7a6ff460cb637fd8d5dbba2baff4e0de5078d2b",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/TavernGroup.lua": "a3e95a85f3a85b74a0f8896bd7a6ff460cb637fd8d5dbba2baff4e0de5078d2b",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/TavernBoxType.lua": "a3e95a85f3a85b74a0f8896bd7a6ff460cb637fd8d5dbba2baff4e0de5078d2b",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/NewSoulChestConfig.lua": "a3e95a85f3a85b74a0f8896bd7a6ff460cb637fd8d5dbba2baff4e0de5078d2b",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRuleTips.lua": "2f98ce55520859fa1a12d9c141133710c2c789c0088587dc4c5f8eb892e8a187",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonDestinyRule.lua": "0b6fbc5060be53e33d9a87bdedffd5d45a333181f53248efe286013b8e899096",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonTimelyRule.lua": "42e18ad142d8ad12f47a77579c2334a05709a4abb267f5af29f000ade5b92847",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonNewbieRule.lua": "934a00995700bb40b1cde2de659cacfd5e3c0f389ccb6f0d9e8cb5988f0a6d08",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/riseStar/summonRiseStarConfirmWin.lua": "9ca87301b2f8dee5050850fd033269287d7e12fa420d10d10b4f9d3164c8ddb3",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonManager.lua": "20d5dfc02ea9fdf68e9441af4df628811e13e4c918ae993553b11189f6a55164",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonNetwork.lua": "d1efe14315dd08770bb38a2cb5d6a697d19f9fd9532dcb34292669f013c65d12",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonScene.lua": "1ba306541d607b38d1275e0481cbd14036ad05a5295d6063fac269abbcf0f5fa",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonWishWindow.lua": "5de12b6da8688b3b454a2afd0c5ec7e0a7a815e855e7736750bdc0639bb03860",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardsWindow.lua": "225845701290e7820d73fa7d11144069172617c1190f8ae591edf40bad07d79f",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRewardCardWindow.lua": "77b335ea6eb8dc57b49e06e303469d165ddab3ebd286042bda9dd8eb7636efe6",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonRecordWin.lua": "076ca291f07ade3b8bdd8df8df9c751a1f32d7a3bcd7daf871beb3e3488862ce",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonDestinyWindow.lua": "8b3ec1bdd91b3efb6309fb49910c46cfe0e8f5d5ad0780d7f2d2469e2c7c94c6",
+    "Crystal Legend/recovered/scripts/lua/com.farlightgames.dgame.gp.apac/assets/remake/data/ui_new/modules/summon/summonNewbieConfirmWin.lua": "5d98597cab718ace1f5da060827e135864237d80d3f8365912c06eea05dff0a7",
+    "Crystal Legend/recovered/scripts/protobuf_utf8/com.farlightgames.dgame.gp.apac/assets/remake/data/up.proto": "6d39073ce8345ef8aba94b34df70a66d6ffae10a5d15b99eb04e1c3374b1e546",
+    "Crystal Legend/recovered/scripts/protobuf_utf8/com.farlightgames.dgame.gp.apac/assets/remake/data/down.proto": "b27b62aa734bcdcab4d9798537848716b00782fe48f1633d0d5ea0047d9b6ed9",
+    "Crystal Legend/recovered/scripts/protobuf_utf8/com.farlightgames.dgame.gp.apac/assets/remake/data/common.proto": "d22c801a1823c31cca7d30d008680d4cfe3a1438827b8462e9c5a21fa6b8bc4c",
+    "Unity/Assets/Zatod/Resources/Data/Heroes.txt": "a96d03cb9393ad3d99bf24664f4b2e432015aa6b5e1ee6ef87f1f14ebc99935b",
+    "Unity/Assets/Zatod/Resources/Data/Items.txt": "c6a791a4f5ad7f70e6e549a8b0a1144ed22bf5fa01e84ef3111157275c75136e"
+  }
+}

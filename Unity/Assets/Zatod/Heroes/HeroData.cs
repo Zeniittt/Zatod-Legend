@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace Zatod.Heroes
 {
@@ -36,6 +37,7 @@ namespace Zatod.Heroes
         public int SchemaVersion = 1;
         public string CharacterId, Name;
         public long Revision, Exp;
+        public NormalSummonState NormalSummon = new NormalSummonState();
         public int Level = 1;
         public int Stamina;
         public long StaminaRecoveryTimestamp;
@@ -52,6 +54,19 @@ namespace Zatod.Heroes
         public List<string> RetiredFormationIds = new List<string>();
         public CampaignProgressData MainCampaignProgress = new CampaignProgressData();
         public List<QuestProgressData> Quests = new List<QuestProgressData>();
+        public CharacterData ClientSnapshot(string includeSummonOperation = null)
+        {
+            var copy = (CharacterData)MemberwiseClone();
+            if (NormalSummon != null)
+            {
+                copy.NormalSummon = NormalSummon.Copy();
+                var history = NormalSummon.Operations.Where(r => r.Command == "summon_roll").SelectMany(r => r.Results.Select(x => new { Receipt = r, Result = x })).OrderByDescending(x => x.Result.DrawNumber).Take(200).Select(x => x.Receipt);
+                copy.NormalSummon.Operations = history.Concat(NormalSummon.Operations.Where(r => r.Command != "summon_roll").TakeLast(20))
+                    .Concat(NormalSummon.Operations.Where(r => r.OperationId == includeSummonOperation)).Distinct().OrderBy(r => r.Revision).ToList();
+            }
+            return copy;
+        }
+
     }
 
     [Serializable] public sealed class Currency { public CurrencyType Type; public long Amount; public string Id; }
